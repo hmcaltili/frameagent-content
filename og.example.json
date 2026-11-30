@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "updated": "2026-11-30",
+ "featured": "ornek1",
+ "works": [
+  {
+   "id": "ornek1",
+   "type": "painting",
+   "country": "TR",
+   "img": "og/ornek1.webp",
+   "avatar": "og/ornek1-avatar.webp",
+   "handle": "@sanatcihesabi",
+   "url": "https://www.instagram.com/sanatcihesabi/",
+   "title": {
+    "tr": "Eserin adı",
+    "en": "Title of the work",
+    "ru": "",
+    "de": "",
+    "fr": "",
+    "es": "",
+    "it": "",
+    "pt": "",
+    "nl": "",
+    "pl": "",
+    "ja": "",
+    "ko": "",
+    "ar": ""
+   },
+   "story": {
+    "tr": "Sanatçının 2-4 cümlelik hikâyesi.",
+    "en": "The artist's story in 2-4 sentences.",
+    "ru": "",
+    "de": "",
+    "fr": "",
+    "es": "",
+    "it": "",
+    "pt": "",
+    "nl": "",
+    "pl": "",
+    "ja": "",
+    "ko": "",
+    "ar": ""
+   }
+  }
+ ]
+}
