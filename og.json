@@ -1,6 +1,47 @@
 {
  "v": 1,
- "updated": "2026-11-30",
- "featured": "",
- "works": []
+ "updated": "2026-12-02",
+ "featured": "erva-side",
+ "works": [
+  {
+   "id": "erva-side",
+   "type": "painting",
+   "country": "TR",
+   "img": "og/erva-side.webp",
+   "avatar": "og/erva-side-avatar.webp",
+   "handle": "@erv.blci",
+   "name": "Erva Balcı",
+   "url": "https://www.instagram.com/erv.blci/",
+   "title": {
+    "tr": "Side",
+    "en": "Side",
+    "ru": "Side",
+    "de": "Side",
+    "fr": "Side",
+    "es": "Side",
+    "it": "Side",
+    "pt": "Side",
+    "nl": "Side",
+    "pl": "Side",
+    "ja": "Side",
+    "ko": "Side",
+    "ar": "Side"
+   },
+   "story": {
+    "tr": "Bir konuşmanın ardından geriye kalanlar üzerine.",
+    "en": "On what remains after a conversation.",
+    "ru": "О том, что остаётся после разговора.",
+    "de": "Über das, was nach einem Gespräch bleibt.",
+    "fr": "Sur ce qui reste après une conversation.",
+    "es": "Sobre lo que queda después de una conversación.",
+    "it": "Su ciò che resta dopo una conversazione.",
+    "pt": "Sobre o que fica depois de uma conversa.",
+    "nl": "Over wat er overblijft na een gesprek.",
+    "pl": "O tym, co zostaje po rozmowie.",
+    "ja": "会話のあとに残るものについて。",
+    "ko": "대화가 끝난 뒤에 남는 것들에 대하여.",
+    "ar": "عمّا يبقى بعد محادثة."
+   }
+  }
+ ]
 }
