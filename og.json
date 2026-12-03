@@ -1,8 +1,48 @@
 {
  "v": 1,
- "updated": "2026-12-02",
- "featured": "erva-side",
+ "updated": "2026-12-03",
+ "featured": "martin-singer",
  "works": [
+  {
+   "id": "martin-singer",
+   "type": "painting",
+   "country": "FR",
+   "img": "og/martin-singer.webp",
+   "avatar": "og/martin-singer-avatar.webp",
+   "handle": "@martin__singer",
+   "name": "Martin Singer",
+   "url": "https://www.instagram.com/martin__singer/",
+   "title": {
+    "tr": "Tesadüfün Zaferi",
+    "en": "The Triumph of Chance",
+    "ru": "Триумф случая",
+    "de": "Der Triumph des Zufalls",
+    "fr": "Le Triomphe du hasard",
+    "es": "El triunfo del azar",
+    "it": "Il trionfo del caso",
+    "pt": "O triunfo do acaso",
+    "nl": "De triomf van het toeval",
+    "pl": "Triumf przypadku",
+    "ja": "偶然の勝利",
+    "ko": "우연의 승리",
+    "ar": "انتصار المصادفة"
+   },
+   "story": {
+    "tr": "Figürlerin düzenini belirleyen, resim yapma eyleminin kendisiydi: Aralık kapının hemen ardında teneke çubuğu büken sakallı adam, başta bir kuryeydi. Hemen arkasında, başının tepesine öpücük konduruyormuş gibi görünen kadın gövdesi bir zamanlar boydan bir figürün parçasıydı; bacaklarından ve ayaklarından kalan izler sonunda ön plandaki, Holofernes'in başını yokluyormuş gibi gösterilen bir figürün parçası oldu. Boyayla anlatılan hikâye değil; hikâyeyi yaratan resmin kendisi.",
+    "en": "It is the act of painting itself that determined the configuration of the figures: the bearded man twisting the tin bar just behind the ajar door was, initially, a deliveryman. The woman's torso just behind him, appearing to plant a kiss on the top of his head, was once part of a full-length figure; some remnants of her legs and feet ended up becoming part of a foreground figure, who is shown feeling the head of Holofernes. It is not the story that is rendered in paint, but rather the painting that creates the story.",
+    "ru": "Расположение фигур определил сам процесс письма: бородатый мужчина, сгибающий жестяной прут прямо за приоткрытой дверью, поначалу был курьером. Женский торс позади него, словно целующий его в макушку, когда-то был частью фигуры в полный рост; остатки её ног и ступней стали частью фигуры на переднем плане, которая будто ощупывает голову Олоферна. Не история передаётся краской, а живопись создаёт историю.",
+    "de": "Es war der Akt des Malens selbst, der die Anordnung der Figuren bestimmte: Der bärtige Mann, der direkt hinter der angelehnten Tür die Blechstange biegt, war ursprünglich ein Lieferbote. Der Frauentorso hinter ihm, der ihm scheinbar einen Kuss auf den Scheitel gibt, gehörte einst zu einer ganzen Figur; Reste ihrer Beine und Füße wurden schließlich Teil einer Figur im Vordergrund, die den Kopf des Holofernes zu ertasten scheint. Nicht die Geschichte wird in Farbe dargestellt, sondern die Malerei erschafft die Geschichte.",
+    "fr": "C'est l'acte de peindre lui-même qui a déterminé la disposition des figures : l'homme barbu qui tord la barre d'étain juste derrière la porte entrouverte était, au départ, un livreur. Le buste de femme juste derrière lui, qui semble lui déposer un baiser sur le sommet du crâne, faisait autrefois partie d'une figure en pied ; des restes de ses jambes et de ses pieds sont devenus une partie d'une figure au premier plan, qui semble palper la tête d'Holopherne. Ce n'est pas l'histoire qui est rendue en peinture, c'est la peinture qui crée l'histoire.",
+    "es": "Fue el propio acto de pintar el que determinó la disposición de las figuras: el hombre barbudo que retuerce la barra de estaño justo detrás de la puerta entreabierta era, al principio, un repartidor. El torso de mujer justo detrás de él, que parece darle un beso en la coronilla, fue una vez parte de una figura de cuerpo entero; algunos restos de sus piernas y pies acabaron formando parte de una figura en primer plano, que aparece palpando la cabeza de Holofernes. No es la historia la que se plasma en pintura, sino la pintura la que crea la historia.",
+    "it": "È stato l'atto stesso del dipingere a determinare la disposizione delle figure: l'uomo barbuto che torce la sbarra di latta proprio dietro la porta socchiusa era, all'inizio, un fattorino. Il busto di donna subito dietro di lui, che sembra baciarlo sulla sommità del capo, faceva un tempo parte di una figura intera; alcuni resti delle sue gambe e dei suoi piedi sono diventati parte di una figura in primo piano, che sembra tastare la testa di Oloferne. Non è la storia a essere resa in pittura, ma la pittura a creare la storia.",
+    "pt": "Foi o próprio ato de pintar que determinou a disposição das figuras: o homem barbudo que torce a barra de lata logo atrás da porta entreaberta era, no início, um entregador. O torso de mulher logo atrás dele, que parece dar-lhe um beijo no alto da cabeça, já fez parte de uma figura de corpo inteiro; restos de suas pernas e pés acabaram virando parte de uma figura em primeiro plano, que aparece apalpando a cabeça de Holofernes. Não é a história que é pintada, é a pintura que cria a história.",
+    "nl": "Het was de daad van het schilderen zelf die de opstelling van de figuren bepaalde: de bebaarde man die net achter de half openstaande deur de tinnen staaf verbuigt, was aanvankelijk een bezorger. De vrouwentorso vlak achter hem, die hem een kus op zijn kruin lijkt te geven, hoorde ooit bij een volledige figuur; resten van haar benen en voeten werden uiteindelijk deel van een figuur op de voorgrond, die het hoofd van Holofernes lijkt te betasten. Niet het verhaal wordt in verf weergegeven, maar het schilderij schept het verhaal.",
+    "pl": "To sam akt malowania zdecydował o układzie postaci: brodaty mężczyzna wyginający cynowy pręt tuż za uchylonymi drzwiami był początkowo dostawcą. Kobiecy tors tuż za nim, który zdaje się składać pocałunek na czubku jego głowy, był niegdyś częścią postaci w pełnej postaci; resztki jej nóg i stóp stały się w końcu częścią postaci na pierwszym planie, która zdaje się dotykać głowy Holofernesa. To nie historia zostaje oddana farbą, lecz malarstwo tworzy historię.",
+    "ja": "人物の配置を決めたのは、描くという行為そのものでした。半開きの扉のすぐ奥でブリキの棒をひねる髭の男は、もともと配達員でした。そのすぐ後ろで彼の頭頂にキスをしているように見える女性の上半身は、かつて全身像の一部でした。その脚や足の名残は、やがて手前の人物の一部となり、その人物はホロフェルネスの首に触れているように描かれています。絵の具で物語が描かれるのではなく、絵が物語を生み出すのです。",
+    "ko": "인물들의 배치를 결정한 것은 그림을 그리는 행위 그 자체였습니다. 살짝 열린 문 바로 뒤에서 양철 막대를 비트는 수염 난 남자는 처음에는 배달원이었습니다. 그의 바로 뒤에서 정수리에 입을 맞추는 듯한 여인의 상반신은 한때 전신상의 일부였고, 그 다리와 발의 흔적은 결국 앞쪽 인물의 일부가 되어 홀로페르네스의 머리를 더듬는 모습으로 그려졌습니다. 물감으로 이야기를 그리는 것이 아니라, 그림이 이야기를 만들어 냅니다.",
+    "ar": "إن فعل الرسم نفسه هو ما حدّد ترتيب الشخصيات: فالرجل الملتحي الذي يلوي القضيب المعدني خلف الباب المواربة كان في البداية عامل توصيل. أما جذع المرأة خلفه مباشرة، الذي يبدو كأنه يطبع قبلة على أعلى رأسه، فكان يومًا جزءًا من شخصية كاملة؛ وصارت بقايا ساقيها وقدميها جزءًا من شخصية في المقدمة تظهر وهي تتلمّس رأس هولوفرنيس. ليست القصة هي ما يُرسم بالألوان، بل اللوحة هي التي تصنع القصة."
+   }
+  },
   {
    "id": "erva-side",
    "type": "painting",
