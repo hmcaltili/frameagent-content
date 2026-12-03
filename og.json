@@ -44,6 +44,46 @@
    }
   },
   {
+   "id": "david-dorow",
+   "type": "painting",
+   "country": "US",
+   "img": "og/david-dorow.webp",
+   "avatar": "og/david-dorow-avatar.webp",
+   "handle": "@sweatypicklespaints",
+   "name": "David Dorow",
+   "url": "https://www.youtube.com/@sweatypicklespaints",
+   "title": {
+    "tr": "Turşu'nun Yolculuğu",
+    "en": "Pickles Journey",
+    "ru": "Путешествие Пиклза",
+    "de": "Pickles' Reise",
+    "fr": "Le voyage de Pickles",
+    "es": "El viaje de Pickles",
+    "it": "Il viaggio di Pickles",
+    "pt": "A jornada de Pickles",
+    "nl": "De reis van Pickles",
+    "pl": "Podróż Picklesa",
+    "ja": "ピクルスの旅",
+    "ko": "피클스의 여행",
+    "ar": "رحلة بيكلز"
+   },
+   "story": {
+    "tr": "Turşu kendini bir plajın üzerinde süzülürken buldu; sakin ve soğukkanlı, ama nasıl aşağı ineceğinden emin değil.",
+    "en": "Pickles has found himself floating over a beach, calm and collected but unsure of how he will get down.",
+    "ru": "Пиклз парит над пляжем: спокойный и невозмутимый, но не знающий, как ему спуститься вниз.",
+    "de": "Pickles schwebt über einem Strand, ruhig und gelassen, aber unsicher, wie er wieder herunterkommen soll.",
+    "fr": "Pickles se retrouve à flotter au-dessus d'une plage, calme et serein, mais sans savoir comment il va redescendre.",
+    "es": "Pickles se encuentra flotando sobre una playa, tranquilo y sereno, pero sin saber cómo va a bajar.",
+    "it": "Pickles si ritrova a fluttuare sopra una spiaggia, calmo e composto, ma incerto su come riuscirà a scendere.",
+    "pt": "Pickles se vê flutuando sobre uma praia, calmo e tranquilo, mas sem saber como vai descer.",
+    "nl": "Pickles zweeft boven een strand, kalm en beheerst, maar onzeker over hoe hij weer naar beneden moet komen.",
+    "pl": "Pickles unosi się nad plażą, spokojny i opanowany, ale niepewny, jak zejdzie na dół.",
+    "ja": "ピクルスは浜辺の上をふわふわと漂っています。落ち着いて冷静ですが、どうやって降りればいいのかはわかりません。",
+    "ko": "피클스는 해변 위를 둥둥 떠다니고 있습니다. 침착하고 차분하지만, 어떻게 내려가야 할지는 모릅니다.",
+    "ar": "وجد بيكلز نفسه يطفو فوق شاطئ، هادئًا ورابط الجأش، لكنه غير متأكد من كيفية النزول."
+   }
+  },
+  {
    "id": "erva-side",
    "type": "painting",
    "country": "TR",
