@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "featured": "martin-singer",
  "works": [
   {
@@ -81,6 +81,46 @@
     "ja": "ピクルスは浜辺の上をふわふわと漂っています。落ち着いて冷静ですが、どうやって降りればいいのかはわかりません。",
     "ko": "피클스는 해변 위를 둥둥 떠다니고 있습니다. 침착하고 차분하지만, 어떻게 내려가야 할지는 모릅니다.",
     "ar": "وجد بيكلز نفسه يطفو فوق شاطئ، هادئًا ورابط الجأش، لكنه غير متأكد من كيفية النزول."
+   }
+  },
+  {
+   "id": "sadman-hafiz",
+   "type": "illustration",
+   "country": "US",
+   "img": "og/sadman-hafiz.webp",
+   "avatar": "og/sadman-hafiz-avatar.webp",
+   "handle": "@sadman_paints",
+   "name": "Sadman Hafiz",
+   "url": "https://www.instagram.com/sadman_paints/",
+   "title": {
+    "tr": "Çalışkan Yaşlı Kadın",
+    "en": "Hardworking Old Lady",
+    "ru": "Трудолюбивая старушка",
+    "de": "Fleißige alte Dame",
+    "fr": "La vieille dame travailleuse",
+    "es": "La anciana trabajadora",
+    "it": "L'anziana laboriosa",
+    "pt": "A velhinha trabalhadora",
+    "nl": "De hardwerkende oude dame",
+    "pl": "Pracowita staruszka",
+    "ja": "働き者のおばあさん",
+    "ko": "부지런한 할머니",
+    "ar": "العجوز المجتهدة"
+   },
+   "story": {
+    "tr": "Bu, benim dünyamdan bir karakter. İllüstrasyonlarımda zaman zaman görebileceğiniz bütün şapkaları, sepetleri ve diğer eşyaları o yapıyor.",
+    "en": "This is a character from my world. She makes all the hats, baskets, and other items you can spot sometimes in my illustrations.",
+    "ru": "Это персонаж из моего мира. Она делает все шляпы, корзины и другие вещи, которые иногда можно заметить на моих иллюстрациях.",
+    "de": "Das ist eine Figur aus meiner Welt. Sie fertigt all die Hüte, Körbe und anderen Dinge, die man manchmal in meinen Illustrationen entdecken kann.",
+    "fr": "C'est un personnage de mon univers. Elle fabrique tous les chapeaux, paniers et autres objets que l'on aperçoit parfois dans mes illustrations.",
+    "es": "Es un personaje de mi mundo. Ella hace todos los sombreros, cestas y demás objetos que a veces puedes ver en mis ilustraciones.",
+    "it": "È un personaggio del mio mondo. Realizza tutti i cappelli, i cesti e gli altri oggetti che a volte si possono scorgere nelle mie illustrazioni.",
+    "pt": "É uma personagem do meu mundo. Ela faz todos os chapéus, cestos e outros objetos que às vezes aparecem nas minhas ilustrações.",
+    "nl": "Dit is een personage uit mijn wereld. Zij maakt alle hoeden, manden en andere voorwerpen die je soms in mijn illustraties kunt ontdekken.",
+    "pl": "To postać z mojego świata. Robi wszystkie kapelusze, kosze i inne przedmioty, które czasem można dostrzec na moich ilustracjach.",
+    "ja": "これは私の世界に住むキャラクターです。私のイラストでときどき見かける帽子やかご、その他の品々は、すべて彼女が作っています。",
+    "ko": "제 세계에 사는 캐릭터입니다. 제 일러스트에서 가끔 보이는 모자, 바구니, 그 밖의 물건들은 모두 그녀가 만든 것입니다.",
+    "ar": "هذه شخصية من عالمي. هي من تصنع كل القبعات والسلال وغيرها من الأشياء التي قد تلمحها أحيانًا في رسوماتي."
    }
   },
   {
