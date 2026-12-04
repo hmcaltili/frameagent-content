@@ -124,6 +124,45 @@
    }
   },
   {
+   "id": "feeling-apple",
+   "type": "digital",
+   "country": "RU",
+   "img": "og/feeling-apple.webp",
+   "avatar": "og/feeling-apple-avatar.webp",
+   "handle": "",
+   "name": "Feeling-Apple",
+   "title": {
+    "tr": "Sıfır Tolerans",
+    "en": "Zero Tolerance",
+    "ru": "Нулевая терпимость",
+    "de": "Null Toleranz",
+    "fr": "Tolérance zéro",
+    "es": "Tolerancia cero",
+    "it": "Tolleranza zero",
+    "pt": "Tolerância zero",
+    "nl": "Nultolerantie",
+    "pl": "Zero tolerancji",
+    "ja": "ゼロ・トレランス",
+    "ko": "무관용",
+    "ar": "عدم التسامح"
+   },
+   "story": {
+    "tr": "Bu eseri hızlıca boyadım, çünkü onun sakin duruşuyla keskin, ödün vermeyen karakteri arasındaki zıtlığı yakalamak istedim. Kimsenin saçmalığına zerre tahammülü olmadan, tam bir kayıtsızlıkla aşağı bakıyor.",
+    "en": "I painted this piece quickly because I wanted to capture the contrast between her calm pose and her sharp, uncompromising character. She looks down with complete indifference and zero tolerance for anyone's nonsense.",
+    "ru": "Я написала эту работу быстро, потому что хотела передать контраст между её спокойной позой и острым, бескомпромиссным характером. Она смотрит сверху вниз с полным безразличием и нулевой терпимостью к чьей-либо чепухе.",
+    "de": "Ich habe dieses Bild schnell gemalt, weil ich den Kontrast zwischen ihrer ruhigen Haltung und ihrem scharfen, kompromisslosen Charakter einfangen wollte. Sie blickt mit völliger Gleichgültigkeit herab und null Toleranz für jeglichen Unsinn.",
+    "fr": "J'ai peint cette œuvre rapidement, car je voulais saisir le contraste entre sa pose calme et son caractère vif et intransigeant. Elle regarde de haut avec une indifférence totale et une tolérance zéro pour les bêtises de quiconque.",
+    "es": "Pinté esta obra rápidamente porque quería captar el contraste entre su pose tranquila y su carácter afilado e intransigente. Mira hacia abajo con total indiferencia y tolerancia cero hacia las tonterías de cualquiera.",
+    "it": "Ho dipinto quest'opera in fretta perché volevo cogliere il contrasto tra la sua posa calma e il suo carattere tagliente e intransigente. Guarda dall'alto con totale indifferenza e tolleranza zero per le sciocchezze di chiunque.",
+    "pt": "Pintei esta obra rapidamente porque queria capturar o contraste entre sua pose calma e seu caráter afiado e intransigente. Ela olha para baixo com total indiferença e tolerância zero para a bobagem de qualquer um.",
+    "nl": "Ik heb dit werk snel geschilderd, omdat ik het contrast wilde vangen tussen haar kalme houding en haar scherpe, compromisloze karakter. Ze kijkt neer met volledige onverschilligheid en nultolerantie voor ieders onzin.",
+    "pl": "Namalowałam to dzieło szybko, bo chciałam uchwycić kontrast między jej spokojną pozą a ostrym, bezkompromisowym charakterem. Patrzy z góry z całkowitą obojętnością i zerową tolerancją dla czyichkolwiek bzdur.",
+    "ja": "彼女の落ち着いた姿勢と、鋭く妥協しない性格との対比をとらえたくて、この作品は素早く描きました。彼女はまったく無関心に見下ろし、誰のくだらなさにも一切容赦しません。",
+    "ko": "그녀의 차분한 자세와 날카롭고 타협하지 않는 성격 사이의 대비를 담고 싶어서 이 작품을 빠르게 그렸습니다. 그녀는 완전한 무관심으로 내려다보며, 누구의 헛소리도 전혀 용납하지 않습니다.",
+    "ar": "رسمت هذا العمل بسرعة لأنني أردت أن ألتقط التناقض بين وقفتها الهادئة وشخصيتها الحادة التي لا تعرف المساومة. إنها تنظر إلى الأسفل بلا مبالاة تامة، ودون أي تسامح مع هراء أي أحد."
+   }
+  },
+  {
    "id": "erva-side",
    "type": "painting",
    "country": "TR",
