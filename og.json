@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "featured": "martin-singer",
  "works": [
   {
@@ -160,6 +160,46 @@
     "ja": "彼女の落ち着いた姿勢と、鋭く妥協しない性格との対比をとらえたくて、この作品は素早く描きました。彼女はまったく無関心に見下ろし、誰のくだらなさにも一切容赦しません。",
     "ko": "그녀의 차분한 자세와 날카롭고 타협하지 않는 성격 사이의 대비를 담고 싶어서 이 작품을 빠르게 그렸습니다. 그녀는 완전한 무관심으로 내려다보며, 누구의 헛소리도 전혀 용납하지 않습니다.",
     "ar": "رسمت هذا العمل بسرعة لأنني أردت أن ألتقط التناقض بين وقفتها الهادئة وشخصيتها الحادة التي لا تعرف المساومة. إنها تنظر إلى الأسفل بلا مبالاة تامة، ودون أي تسامح مع هراء أي أحد."
+   }
+  },
+  {
+   "id": "hany-kayal",
+   "type": "digital",
+   "country": "SY",
+   "img": "og/hany-kayal.webp",
+   "avatar": "og/hany-kayal-avatar.webp",
+   "handle": "@hany.kayal",
+   "name": "Hany Kayal",
+   "url": "https://www.instagram.com/hany.kayal/",
+   "title": {
+    "tr": "Stil Çalışması",
+    "en": "Style Study",
+    "ru": "Стилевой этюд",
+    "de": "Stilstudie",
+    "fr": "Étude de style",
+    "es": "Estudio de estilo",
+    "it": "Studio di stile",
+    "pt": "Estudo de estilo",
+    "nl": "Stijlstudie",
+    "pl": "Studium stylu",
+    "ja": "スタイル・スタディ",
+    "ko": "스타일 스터디",
+    "ar": "دراسة أسلوبية"
+   },
+   "story": {
+    "tr": "Bu eser punk müzikten ilham alıyor. Punk'ın tavrı ve enerjisi büyük bir ilham kaynağı; bu eseri yaparken ana odağım, onun müzikal bir havanın görsel karşılığı olmasıydı.",
+    "en": "This work is inspired by punk music. The attitude and the energy are a great source of inspiration, and that was my main focus when creating this work: for it to be a visual representation of a musical vibe.",
+    "ru": "Эта работа вдохновлена панк-музыкой. Её дерзость и энергия — огромный источник вдохновения, и при создании работы я прежде всего хотел, чтобы она стала визуальным воплощением музыкального настроения.",
+    "de": "Dieses Werk ist von Punkmusik inspiriert. Ihre Haltung und Energie sind eine große Inspirationsquelle, und genau darauf lag mein Fokus: Das Werk sollte die visuelle Darstellung einer musikalischen Stimmung sein.",
+    "fr": "Cette œuvre est inspirée par la musique punk. Son attitude et son énergie sont une grande source d'inspiration, et c'était mon objectif principal : que l'œuvre soit la représentation visuelle d'une ambiance musicale.",
+    "es": "Esta obra está inspirada en la música punk. Su actitud y su energía son una gran fuente de inspiración, y ese fue mi objetivo principal al crearla: que fuera la representación visual de una vibra musical.",
+    "it": "Quest'opera è ispirata alla musica punk. L'attitudine e l'energia sono una grande fonte d'ispirazione, ed era questo il mio obiettivo principale: che l'opera fosse la rappresentazione visiva di un'atmosfera musicale.",
+    "pt": "Esta obra é inspirada na música punk. A atitude e a energia são uma grande fonte de inspiração, e esse foi meu foco principal ao criá-la: que fosse uma representação visual de uma vibe musical.",
+    "nl": "Dit werk is geïnspireerd door punkmuziek. De attitude en de energie zijn een grote inspiratiebron, en dat was mijn belangrijkste focus: dat het werk een visuele weergave zou zijn van een muzikale sfeer.",
+    "pl": "To dzieło jest inspirowane muzyką punkową. Jej postawa i energia są wielkim źródłem inspiracji i właśnie na tym skupiłem się, tworząc je: by było wizualnym odzwierciedleniem muzycznego klimatu.",
+    "ja": "この作品はパンク音楽に着想を得ています。その姿勢とエネルギーは大きなインスピレーションの源で、制作するうえで何より大切にしたのは、音楽の空気感を視覚で表現することでした。",
+    "ko": "이 작품은 펑크 음악에서 영감을 받았습니다. 펑크의 태도와 에너지는 큰 영감의 원천이며, 작업하면서 가장 집중한 것은 음악적 분위기를 시각적으로 표현하는 것이었습니다.",
+    "ar": "هذا العمل مستوحى من موسيقى البانك. فالروح والطاقة فيها مصدر إلهام كبير، وكان هذا تركيزي الأساسي عند إنجاز العمل: أن يكون تمثيلًا بصريًا لأجواء موسيقية."
    }
   },
   {
