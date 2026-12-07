@@ -1,8 +1,48 @@
 {
  "v": 1,
  "updated": "2026-12-07",
- "featured": "martin-singer",
+ "featured": "nicholas-chistiakov",
  "works": [
+  {
+   "id": "nicholas-chistiakov",
+   "type": "painting",
+   "country": "US",
+   "img": "og/nicholas-chistiakov.webp",
+   "avatar": "og/nicholas-chistiakov-avatar.webp",
+   "handle": "@nicholaaschiao7",
+   "name": "Nicholas Chistiakov",
+   "url": "https://www.instagram.com/nicholaaschiao7/",
+   "title": {
+    "tr": "Solar Milk XI",
+    "en": "Solar Milk XI",
+    "ru": "Solar Milk XI",
+    "de": "Solar Milk XI",
+    "fr": "Solar Milk XI",
+    "es": "Solar Milk XI",
+    "it": "Solar Milk XI",
+    "pt": "Solar Milk XI",
+    "nl": "Solar Milk XI",
+    "pl": "Solar Milk XI",
+    "ja": "Solar Milk XI",
+    "ko": "Solar Milk XI",
+    "ar": "Solar Milk XI"
+   },
+   "story": {
+    "tr": "Solar Milk serisi, güneş ışığından üretilen besin fikrinden ilham aldı. Ağaçlar hareketsiz ama kimseye zarar vermeden yaşayabiliyorsa, insanlar da yaşayabilmeli. İnsanlık bir gün ölümsüzlüğe ulaşacak ve Chiao'ya göre zararsız besin, etik bir ölümsüzlüğün anahtarı. Noktacı teknik bize atomları ve molekülleri hatırlatmak için seçildi; caz ritmindeki kompozisyon ise çiçek biçimlerini çağrıştırarak huzurlu ve olumlu bir görüntü oluşturuyor.",
+    "en": "The Solar Milk series was inspired by the idea of food generated from sunlight. If trees are able to live static but cruelty-free lives, then humans should be able to as well. Humans will one day achieve immortality, and in Chiao's opinion, cruelty-free food is key to ethical immortality. The pointillist technique was chosen to remind us of atoms and molecules, and the jazz-like composition tends to represent floral forms, creating an idyllic, positive image.",
+    "ru": "Серия Solar Milk вдохновлена идеей пищи, созданной солнечным светом. Если деревья могут жить неподвижно, никому не причиняя вреда, то и люди должны так уметь. Однажды человечество достигнет бессмертия, и, по мнению Чиао, пища без жестокости — ключ к этичному бессмертию. Пуантилистская техника выбрана, чтобы напомнить об атомах и молекулах, а джазовая композиция передаёт цветочные формы, создавая идиллический, светлый образ.",
+    "de": "Die Serie Solar Milk wurde von der Idee einer Nahrung inspiriert, die aus Sonnenlicht entsteht. Wenn Bäume regungslos und doch ohne Grausamkeit leben können, sollten Menschen das auch können. Eines Tages werden Menschen die Unsterblichkeit erreichen, und nach Chiaos Ansicht ist grausamkeitsfreie Nahrung der Schlüssel zu einer ethischen Unsterblichkeit. Die pointillistische Technik soll an Atome und Moleküle erinnern, und die jazzartige Komposition deutet Blumenformen an und schafft ein idyllisches, positives Bild.",
+    "fr": "La série Solar Milk s'inspire de l'idée d'une nourriture produite par la lumière du soleil. Si les arbres peuvent vivre immobiles mais sans cruauté, les humains devraient pouvoir en faire autant. L'humanité atteindra un jour l'immortalité et, selon Chiao, une nourriture sans cruauté est la clé d'une immortalité éthique. La technique pointilliste rappelle les atomes et les molécules, et la composition aux airs de jazz évoque des formes florales, pour une image idyllique et positive.",
+    "es": "La serie Solar Milk se inspiró en la idea de un alimento generado a partir de la luz solar. Si los árboles pueden vivir quietos pero sin crueldad, los humanos también deberían poder hacerlo. Algún día la humanidad alcanzará la inmortalidad y, en opinión de Chiao, el alimento libre de crueldad es la clave de una inmortalidad ética. La técnica puntillista se eligió para recordarnos los átomos y las moléculas, y la composición, casi jazzística, evoca formas florales y crea una imagen idílica y positiva.",
+    "it": "La serie Solar Milk nasce dall'idea di un cibo generato dalla luce del sole. Se gli alberi riescono a vivere immobili ma senza crudeltà, anche gli esseri umani dovrebbero poterlo fare. Un giorno l'umanità raggiungerà l'immortalità e, secondo Chiao, un cibo senza crudeltà è la chiave per un'immortalità etica. La tecnica puntinista ricorda atomi e molecole, mentre la composizione dal ritmo jazz evoca forme floreali, creando un'immagine idilliaca e positiva.",
+    "pt": "A série Solar Milk foi inspirada na ideia de um alimento gerado a partir da luz do sol. Se as árvores conseguem viver paradas, mas sem crueldade, os humanos também deveriam conseguir. Um dia a humanidade alcançará a imortalidade e, na opinião de Chiao, o alimento livre de crueldade é a chave para uma imortalidade ética. A técnica pontilhista foi escolhida para lembrar átomos e moléculas, e a composição com ritmo de jazz evoca formas florais, criando uma imagem idílica e positiva.",
+    "nl": "De serie Solar Milk is geïnspireerd op het idee van voedsel dat uit zonlicht ontstaat. Als bomen stil maar zonder wreedheid kunnen leven, zouden mensen dat ook moeten kunnen. Op een dag zal de mens onsterfelijkheid bereiken, en volgens Chiao is diervriendelijk voedsel de sleutel tot een ethische onsterfelijkheid. De pointillistische techniek herinnert aan atomen en moleculen, en de jazzachtige compositie roept bloemvormen op en schept een idyllisch, positief beeld.",
+    "pl": "Seria Solar Milk powstała z idei pożywienia wytwarzanego ze światła słonecznego. Skoro drzewa potrafią żyć nieruchomo, nikogo nie krzywdząc, ludzie też powinni to umieć. Pewnego dnia ludzkość osiągnie nieśmiertelność, a według Chiao żywność wolna od okrucieństwa jest kluczem do etycznej nieśmiertelności. Technikę puentylistyczną wybrano, by przypominała atomy i cząsteczki, a jazzowa kompozycja przywołuje kwiatowe formy, tworząc sielski, pozytywny obraz.",
+    "ja": "「Solar Milk」シリーズは、太陽の光から生まれる食べ物という発想から生まれました。木々が動かずとも誰も傷つけずに生きられるなら、人間にもできるはずです。人類はいつか不老不死に到達し、チアオの考えでは、誰も傷つけない食べ物こそが倫理的な不老不死の鍵です。点描の技法は原子や分子を思い起こさせるために選ばれ、ジャズのような構図が花の形を描き出し、穏やかで前向きなイメージをつくっています。",
+    "ko": "Solar Milk 시리즈는 햇빛으로 만들어지는 음식이라는 아이디어에서 시작되었습니다. 나무가 한자리에 머물면서도 누구도 해치지 않고 살 수 있다면, 인간도 그럴 수 있어야 합니다. 인류는 언젠가 불멸에 이를 것이고, 치아오는 잔인함 없는 음식이 윤리적인 불멸의 열쇠라고 생각합니다. 점묘 기법은 원자와 분자를 떠올리게 하려고 선택했으며, 재즈 같은 구성은 꽃의 형태를 그려 내어 목가적이고 긍정적인 이미지를 만듭니다.",
+    "ar": "استُلهمت سلسلة Solar Milk من فكرة غذاء يُصنع من ضوء الشمس. فإذا كانت الأشجار قادرة على العيش ساكنة دون أن تؤذي أحدًا، فينبغي أن يقدر البشر على ذلك أيضًا. سيبلغ الإنسان يومًا الخلود، ويرى تشياو أن الغذاء الخالي من القسوة هو مفتاح الخلود الأخلاقي. اختيرت التقنية التنقيطية لتذكّرنا بالذرات والجزيئات، فيما يستحضر التكوين ذو الإيقاع الجازي أشكالًا زهرية، فيخلق صورة مثالية وإيجابية."
+   }
+  },
   {
    "id": "martin-singer",
    "type": "painting",
@@ -240,46 +280,6 @@
     "ja": "会話のあとに残るものについて。",
     "ko": "대화가 끝난 뒤에 남는 것들에 대하여.",
     "ar": "عمّا يبقى بعد محادثة."
-   }
-  },
-  {
-   "id": "nicholas-chistiakov",
-   "type": "painting",
-   "country": "US",
-   "img": "og/nicholas-chistiakov.webp",
-   "avatar": "og/nicholas-chistiakov-avatar.webp",
-   "handle": "@nicholaaschiao7",
-   "name": "Nicholas Chistiakov",
-   "url": "https://www.instagram.com/nicholaaschiao7/",
-   "title": {
-    "tr": "Solar Milk XI",
-    "en": "Solar Milk XI",
-    "ru": "Solar Milk XI",
-    "de": "Solar Milk XI",
-    "fr": "Solar Milk XI",
-    "es": "Solar Milk XI",
-    "it": "Solar Milk XI",
-    "pt": "Solar Milk XI",
-    "nl": "Solar Milk XI",
-    "pl": "Solar Milk XI",
-    "ja": "Solar Milk XI",
-    "ko": "Solar Milk XI",
-    "ar": "Solar Milk XI"
-   },
-   "story": {
-    "tr": "Solar Milk serisi, güneş ışığından üretilen besin fikrinden ilham aldı. Ağaçlar hareketsiz ama kimseye zarar vermeden yaşayabiliyorsa, insanlar da yaşayabilmeli. İnsanlık bir gün ölümsüzlüğe ulaşacak ve Chiao'ya göre zararsız besin, etik bir ölümsüzlüğün anahtarı. Noktacı teknik bize atomları ve molekülleri hatırlatmak için seçildi; caz ritmindeki kompozisyon ise çiçek biçimlerini çağrıştırarak huzurlu ve olumlu bir görüntü oluşturuyor.",
-    "en": "The Solar Milk series was inspired by the idea of food generated from sunlight. If trees are able to live static but cruelty-free lives, then humans should be able to as well. Humans will one day achieve immortality, and in Chiao's opinion, cruelty-free food is key to ethical immortality. The pointillist technique was chosen to remind us of atoms and molecules, and the jazz-like composition tends to represent floral forms, creating an idyllic, positive image.",
-    "ru": "Серия Solar Milk вдохновлена идеей пищи, созданной солнечным светом. Если деревья могут жить неподвижно, никому не причиняя вреда, то и люди должны так уметь. Однажды человечество достигнет бессмертия, и, по мнению Чиао, пища без жестокости — ключ к этичному бессмертию. Пуантилистская техника выбрана, чтобы напомнить об атомах и молекулах, а джазовая композиция передаёт цветочные формы, создавая идиллический, светлый образ.",
-    "de": "Die Serie Solar Milk wurde von der Idee einer Nahrung inspiriert, die aus Sonnenlicht entsteht. Wenn Bäume regungslos und doch ohne Grausamkeit leben können, sollten Menschen das auch können. Eines Tages werden Menschen die Unsterblichkeit erreichen, und nach Chiaos Ansicht ist grausamkeitsfreie Nahrung der Schlüssel zu einer ethischen Unsterblichkeit. Die pointillistische Technik soll an Atome und Moleküle erinnern, und die jazzartige Komposition deutet Blumenformen an und schafft ein idyllisches, positives Bild.",
-    "fr": "La série Solar Milk s'inspire de l'idée d'une nourriture produite par la lumière du soleil. Si les arbres peuvent vivre immobiles mais sans cruauté, les humains devraient pouvoir en faire autant. L'humanité atteindra un jour l'immortalité et, selon Chiao, une nourriture sans cruauté est la clé d'une immortalité éthique. La technique pointilliste rappelle les atomes et les molécules, et la composition aux airs de jazz évoque des formes florales, pour une image idyllique et positive.",
-    "es": "La serie Solar Milk se inspiró en la idea de un alimento generado a partir de la luz solar. Si los árboles pueden vivir quietos pero sin crueldad, los humanos también deberían poder hacerlo. Algún día la humanidad alcanzará la inmortalidad y, en opinión de Chiao, el alimento libre de crueldad es la clave de una inmortalidad ética. La técnica puntillista se eligió para recordarnos los átomos y las moléculas, y la composición, casi jazzística, evoca formas florales y crea una imagen idílica y positiva.",
-    "it": "La serie Solar Milk nasce dall'idea di un cibo generato dalla luce del sole. Se gli alberi riescono a vivere immobili ma senza crudeltà, anche gli esseri umani dovrebbero poterlo fare. Un giorno l'umanità raggiungerà l'immortalità e, secondo Chiao, un cibo senza crudeltà è la chiave per un'immortalità etica. La tecnica puntinista ricorda atomi e molecole, mentre la composizione dal ritmo jazz evoca forme floreali, creando un'immagine idilliaca e positiva.",
-    "pt": "A série Solar Milk foi inspirada na ideia de um alimento gerado a partir da luz do sol. Se as árvores conseguem viver paradas, mas sem crueldade, os humanos também deveriam conseguir. Um dia a humanidade alcançará a imortalidade e, na opinião de Chiao, o alimento livre de crueldade é a chave para uma imortalidade ética. A técnica pontilhista foi escolhida para lembrar átomos e moléculas, e a composição com ritmo de jazz evoca formas florais, criando uma imagem idílica e positiva.",
-    "nl": "De serie Solar Milk is geïnspireerd op het idee van voedsel dat uit zonlicht ontstaat. Als bomen stil maar zonder wreedheid kunnen leven, zouden mensen dat ook moeten kunnen. Op een dag zal de mens onsterfelijkheid bereiken, en volgens Chiao is diervriendelijk voedsel de sleutel tot een ethische onsterfelijkheid. De pointillistische techniek herinnert aan atomen en moleculen, en de jazzachtige compositie roept bloemvormen op en schept een idyllisch, positief beeld.",
-    "pl": "Seria Solar Milk powstała z idei pożywienia wytwarzanego ze światła słonecznego. Skoro drzewa potrafią żyć nieruchomo, nikogo nie krzywdząc, ludzie też powinni to umieć. Pewnego dnia ludzkość osiągnie nieśmiertelność, a według Chiao żywność wolna od okrucieństwa jest kluczem do etycznej nieśmiertelności. Technikę puentylistyczną wybrano, by przypominała atomy i cząsteczki, a jazzowa kompozycja przywołuje kwiatowe formy, tworząc sielski, pozytywny obraz.",
-    "ja": "「Solar Milk」シリーズは、太陽の光から生まれる食べ物という発想から生まれました。木々が動かずとも誰も傷つけずに生きられるなら、人間にもできるはずです。人類はいつか不老不死に到達し、チアオの考えでは、誰も傷つけない食べ物こそが倫理的な不老不死の鍵です。点描の技法は原子や分子を思い起こさせるために選ばれ、ジャズのような構図が花の形を描き出し、穏やかで前向きなイメージをつくっています。",
-    "ko": "Solar Milk 시리즈는 햇빛으로 만들어지는 음식이라는 아이디어에서 시작되었습니다. 나무가 한자리에 머물면서도 누구도 해치지 않고 살 수 있다면, 인간도 그럴 수 있어야 합니다. 인류는 언젠가 불멸에 이를 것이고, 치아오는 잔인함 없는 음식이 윤리적인 불멸의 열쇠라고 생각합니다. 점묘 기법은 원자와 분자를 떠올리게 하려고 선택했으며, 재즈 같은 구성은 꽃의 형태를 그려 내어 목가적이고 긍정적인 이미지를 만듭니다.",
-    "ar": "استُلهمت سلسلة Solar Milk من فكرة غذاء يُصنع من ضوء الشمس. فإذا كانت الأشجار قادرة على العيش ساكنة دون أن تؤذي أحدًا، فينبغي أن يقدر البشر على ذلك أيضًا. سيبلغ الإنسان يومًا الخلود، ويرى تشياو أن الغذاء الخالي من القسوة هو مفتاح الخلود الأخلاقي. اختيرت التقنية التنقيطية لتذكّرنا بالذرات والجزيئات، فيما يستحضر التكوين ذو الإيقاع الجازي أشكالًا زهرية، فيخلق صورة مثالية وإيجابية."
    }
   }
  ]
