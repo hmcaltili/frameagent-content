@@ -44,6 +44,46 @@
    }
   },
   {
+   "id": "kristine-veshaguri",
+   "type": "painting",
+   "country": "GE",
+   "img": "og/kristine-veshaguri.webp",
+   "avatar": "og/kristine-veshaguri-avatar.webp",
+   "handle": "@kristiukii",
+   "name": "Kristine Veshaguri",
+   "url": "https://www.instagram.com/kristiukii/",
+   "title": {
+    "tr": "Gün Doğarken Uyanmak",
+    "en": "Waking Up at Sunrise",
+    "ru": "Пробуждение на рассвете",
+    "de": "Aufwachen bei Sonnenaufgang",
+    "fr": "Se réveiller au lever du soleil",
+    "es": "Despertar al amanecer",
+    "it": "Svegliarsi all'alba",
+    "pt": "Acordar ao nascer do sol",
+    "nl": "Wakker worden bij zonsopgang",
+    "pl": "Przebudzenie o wschodzie słońca",
+    "ja": "日の出に目覚めて",
+    "ko": "해 뜰 무렵의 기상",
+    "ar": "الاستيقاظ عند الشروق"
+   },
+   "story": {
+    "tr": "Bu resimde soğuk ve sıcak renkler arasındaki karşıtlığı göstermek istedim. Sabah erkenden uyanıp pencereye baktığında hissettiğin o sıcak, huzurlu duyguyu; hayatın o küçük anının sıcaklığını yansıtmak istedim.",
+    "en": "With this painting I wanted to show the contrast between cold and warm colours, and to capture the cozy feeling of waking up early in the morning, looking at your window, and feeling the warmth of that small moment of life.",
+    "ru": "В этой работе я хотела показать контраст холодных и тёплых цветов и передать уютное чувство, когда просыпаешься рано утром, смотришь в окно и ощущаешь тепло этого маленького мгновения жизни.",
+    "de": "Mit diesem Bild wollte ich den Kontrast zwischen kalten und warmen Farben zeigen und das gemütliche Gefühl einfangen, wenn man frühmorgens aufwacht, aus dem Fenster schaut und die Wärme dieses kleinen Lebensmoments spürt.",
+    "fr": "Avec cette peinture, j'ai voulu montrer le contraste entre les couleurs froides et chaudes, et saisir ce sentiment douillet quand on se réveille tôt le matin, qu'on regarde par la fenêtre et qu'on ressent la chaleur de ce petit moment de vie.",
+    "es": "Con esta pintura quise mostrar el contraste entre colores fríos y cálidos, y transmitir esa sensación acogedora de despertar temprano por la mañana, mirar por la ventana y sentir la calidez de ese pequeño momento de la vida.",
+    "it": "Con questo dipinto ho voluto mostrare il contrasto tra colori freddi e caldi e trasmettere la sensazione accogliente di svegliarsi presto la mattina, guardare dalla finestra e sentire il calore di quel piccolo momento di vita.",
+    "pt": "Com esta pintura quis mostrar o contraste entre cores frias e quentes e captar a sensação aconchegante de acordar cedo de manhã, olhar pela janela e sentir o calor desse pequeno momento da vida.",
+    "nl": "Met dit schilderij wilde ik het contrast tussen koude en warme kleuren laten zien, en dat knusse gevoel vangen als je 's ochtends vroeg wakker wordt, uit je raam kijkt en de warmte van dat kleine moment in het leven voelt.",
+    "pl": "Tym obrazem chciałam pokazać kontrast między zimnymi i ciepłymi kolorami oraz oddać przytulne uczucie, gdy budzisz się wcześnie rano, patrzysz w okno i czujesz ciepło tej małej chwili życia.",
+    "ja": "この作品では、寒色と暖色のコントラストを表現したいと思いました。朝早く目覚めて窓の外を眺めたときの、あの心地よく温かな気持ち――人生のささやかな一瞬のぬくもりを伝えたかったのです。",
+    "ko": "이 그림에서 차가운 색과 따뜻한 색의 대비를 보여 주고 싶었습니다. 이른 아침에 눈을 떠 창밖을 바라볼 때의 포근한 느낌, 삶의 작은 순간이 주는 따스함을 담고 싶었습니다.",
+    "ar": "أردت في هذه اللوحة أن أُظهر التباين بين الألوان الباردة والدافئة، وأن أنقل ذلك الشعور الدافئ حين تستيقظ باكرًا في الصباح وتنظر إلى نافذتك فتشعر بدفء تلك اللحظة الصغيرة من الحياة."
+   }
+  },
+  {
    "id": "ognjen-pavkovic",
    "type": "illustration",
    "country": "RS",
