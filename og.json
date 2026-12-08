@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "featured": "nicholas-chistiakov",
  "works": [
   {
@@ -41,6 +41,45 @@
     "ja": "「Solar Milk」シリーズは、太陽の光から生まれる食べ物という発想から生まれました。木々が動かずとも誰も傷つけずに生きられるなら、人間にもできるはずです。人類はいつか不老不死に到達し、チアオの考えでは、誰も傷つけない食べ物こそが倫理的な不老不死の鍵です。点描の技法は原子や分子を思い起こさせるために選ばれ、ジャズのような構図が花の形を描き出し、穏やかで前向きなイメージをつくっています。",
     "ko": "Solar Milk 시리즈는 햇빛으로 만들어지는 음식이라는 아이디어에서 시작되었습니다. 나무가 한자리에 머물면서도 누구도 해치지 않고 살 수 있다면, 인간도 그럴 수 있어야 합니다. 인류는 언젠가 불멸에 이를 것이고, 치아오는 잔인함 없는 음식이 윤리적인 불멸의 열쇠라고 생각합니다. 점묘 기법은 원자와 분자를 떠올리게 하려고 선택했으며, 재즈 같은 구성은 꽃의 형태를 그려 내어 목가적이고 긍정적인 이미지를 만듭니다.",
     "ar": "استُلهمت سلسلة Solar Milk من فكرة غذاء يُصنع من ضوء الشمس. فإذا كانت الأشجار قادرة على العيش ساكنة دون أن تؤذي أحدًا، فينبغي أن يقدر البشر على ذلك أيضًا. سيبلغ الإنسان يومًا الخلود، ويرى تشياو أن الغذاء الخالي من القسوة هو مفتاح الخلود الأخلاقي. اختيرت التقنية التنقيطية لتذكّرنا بالذرات والجزيئات، فيما يستحضر التكوين ذو الإيقاع الجازي أشكالًا زهرية، فيخلق صورة مثالية وإيجابية."
+   }
+  },
+  {
+   "id": "ognjen-pavkovic",
+   "type": "illustration",
+   "country": "RS",
+   "img": "og/ognjen-pavkovic.webp",
+   "handle": "@ogipavkovic",
+   "name": "Ognjen Pavkovic",
+   "url": "https://www.instagram.com/ogipavkovic/",
+   "title": {
+    "tr": "Little Sunshine — Sayfa 36",
+    "en": "Little Sunshine — Page 36",
+    "ru": "Little Sunshine — страница 36",
+    "de": "Little Sunshine — Seite 36",
+    "fr": "Little Sunshine — page 36",
+    "es": "Little Sunshine — página 36",
+    "it": "Little Sunshine — pagina 36",
+    "pt": "Little Sunshine — página 36",
+    "nl": "Little Sunshine — pagina 36",
+    "pl": "Little Sunshine — strona 36",
+    "ja": "Little Sunshine — 36ページ",
+    "ko": "Little Sunshine — 36쪽",
+    "ar": "Little Sunshine — الصفحة 36"
+   },
+   "story": {
+    "tr": "Little Sunshine adlı resimli kitabın son sayfalarından biri. Sunshine sonunda Gölgesi'yle, yani iç duygularının ve zihnini kurcalayan düşüncelerin simgesiyle yüzleşir ve onunla barışır. O andan itibaren birlikte hasta bir filizi kurtarmaya çalışırlar: onu çevredeki çimen, temiz hava ve sıcak güneş ışığı olan tek yere, tepenin zirvesine taşırlar.",
+    "en": "One of the final pages of the picture book Little Sunshine. Sunshine has finally faced her Shadow, a symbol of her inner feelings and intrusive thoughts, and made peace with her. From that moment on, they work together to save a sick sprout, carrying her to the top of a hill: the only place around with grass, clean air and warm sunlight.",
+    "ru": "Одна из последних страниц книжки с картинками Little Sunshine. Солнышко наконец встретилась лицом к лицу со своей Тенью — символом её внутренних чувств и навязчивых мыслей — и примирилась с ней. С этого момента они вместе спасают больной росток и несут его на вершину холма — единственное место вокруг, где есть трава, чистый воздух и тёплый солнечный свет.",
+    "de": "Eine der letzten Seiten des Bilderbuchs Little Sunshine. Sunshine hat sich endlich ihrem Schatten gestellt, einem Symbol für ihre inneren Gefühle und aufdringlichen Gedanken, und Frieden mit ihm geschlossen. Von da an arbeiten sie zusammen, um einen kranken Spross zu retten, und tragen ihn auf den Gipfel eines Hügels: den einzigen Ort weit und breit mit Gras, sauberer Luft und warmem Sonnenlicht.",
+    "fr": "L'une des dernières pages de l'album illustré Little Sunshine. Sunshine a enfin affronté son Ombre, symbole de ses sentiments intérieurs et de ses pensées intrusives, et a fait la paix avec elle. Dès lors, elles s'unissent pour sauver une pousse malade en la portant au sommet d'une colline : le seul endroit alentour où il y a de l'herbe, de l'air pur et un soleil chaud.",
+    "es": "Una de las últimas páginas del libro ilustrado Little Sunshine. Sunshine por fin se enfrenta a su Sombra, símbolo de sus sentimientos internos y pensamientos intrusivos, y hace las paces con ella. Desde entonces trabajan juntas para salvar un brote enfermo, llevándolo a la cima de una colina: el único lugar de la zona con hierba, aire limpio y cálida luz del sol.",
+    "it": "Una delle ultime pagine dell'albo illustrato Little Sunshine. Sunshine ha finalmente affrontato la sua Ombra, simbolo dei suoi sentimenti interiori e dei pensieri intrusivi, e ha fatto pace con lei. Da quel momento lavorano insieme per salvare un germoglio malato, portandolo in cima a una collina: l'unico posto nei dintorni con erba, aria pulita e la calda luce del sole.",
+    "pt": "Uma das últimas páginas do livro ilustrado Little Sunshine. Sunshine finalmente enfrentou a sua Sombra, símbolo dos seus sentimentos interiores e pensamentos intrusivos, e fez as pazes com ela. A partir daí, trabalham juntas para salvar um broto doente, levando-o ao topo de uma colina: o único lugar por perto com relva, ar limpo e luz do sol quente.",
+    "nl": "Een van de laatste pagina's van het prentenboek Little Sunshine. Sunshine heeft eindelijk haar Schaduw onder ogen gezien, een symbool voor haar innerlijke gevoelens en opdringerige gedachten, en vrede met haar gesloten. Vanaf dat moment werken ze samen om een ziek scheutje te redden door het naar de top van een heuvel te dragen: de enige plek in de buurt met gras, schone lucht en warm zonlicht.",
+    "pl": "Jedna z ostatnich stron książki obrazkowej Little Sunshine. Słoneczko w końcu stanęło twarzą w twarz ze swoim Cieniem — symbolem wewnętrznych uczuć i natrętnych myśli — i pogodziło się z nim. Od tej chwili razem ratują chory kiełek, niosąc go na szczyt wzgórza: jedyne miejsce w okolicy, gdzie jest trawa, czyste powietrze i ciepłe słońce.",
+    "ja": "絵本『Little Sunshine』の終盤の一ページ。サンシャインはついに自分の「影」――内なる感情や頭を離れない思いの象徴――と向き合い、和解します。その瞬間から二人は力を合わせ、病気の新芽を救うために丘の頂上へと運びます。そこはあたりで唯一、草と澄んだ空気と暖かな日差しがある場所なのです。",
+    "ko": "그림책 『Little Sunshine』의 마지막 장면 중 하나입니다. 선샤인은 마침내 자신의 그림자, 곧 내면의 감정과 떨쳐지지 않는 생각을 상징하는 존재와 마주하고 화해합니다. 그 순간부터 둘은 함께 아픈 새싹을 구하기 위해 언덕 꼭대기로 데려갑니다. 그곳은 주변에서 유일하게 풀과 맑은 공기, 따뜻한 햇살이 있는 곳입니다.",
+    "ar": "إحدى الصفحات الأخيرة من الكتاب المصوّر Little Sunshine. تواجه صن شاين أخيرًا ظلّها، رمز مشاعرها الداخلية وأفكارها المتطفلة، وتتصالح معه. ومنذ تلك اللحظة تعملان معًا لإنقاذ برعم مريض بحمله إلى قمة التل: المكان الوحيد في الجوار الذي فيه عشب وهواء نقي وشمس دافئة."
    }
   },
   {
