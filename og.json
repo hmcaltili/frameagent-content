@@ -44,6 +44,46 @@
    }
   },
   {
+   "id": "m-freddy",
+   "type": "drawing",
+   "country": "GB",
+   "img": "og/m-freddy.webp",
+   "avatar": "og/m-freddy-avatar.webp",
+   "handle": "@mfreddy.studio",
+   "name": "M. Freddy",
+   "url": "https://studio.mfreddy.com/",
+   "title": {
+    "en": "Felicity",
+    "tr": "Felicity",
+    "ru": "Фелисити",
+    "de": "Felicity",
+    "fr": "Felicity",
+    "es": "Felicity",
+    "it": "Felicity",
+    "pt": "Felicity",
+    "nl": "Felicity",
+    "pl": "Felicity",
+    "ja": "フェリシティ",
+    "ko": "펠리시티",
+    "ar": "فيليسيتي"
+   },
+   "story": {
+    "en": "Freddy's series The Horticulture Gala brings together surreal characters and flowers selected by his Airedale terrier, an enthusiastic botanist with no sense of time. His former life photographing supermodels at New York Fashion Week, including the Hadids, informs the pastel drawings' sense of movement. He draws inspiration from his time at Parsons. There, he studied with James Romberger, an artist in the East Village canon alongside Basquiat, Wojnarowicz, and McGinley.",
+    "tr": "Freddy'nin The Horticulture Gala serisi, gerçeküstü karakterleri ve zaman kavramı olmayan hevesli bir botanikçi olan Airedale teriyerinin seçtiği çiçekleri bir araya getiriyor. New York Moda Haftası'nda Hadid kardeşler dahil süpermodelleri fotoğrafladığı eski hayatı, pastel çizimlerindeki hareket duygusunu besliyor. İlhamını Parsons'taki yıllarından alıyor; orada, East Village kanonunda Basquiat, Wojnarowicz ve McGinley ile birlikte anılan sanatçı James Romberger'den ders aldı. (İngilizceden çevrilmiştir)",
+    "ru": "Серия Фредди The Horticulture Gala объединяет сюрреалистических персонажей и цветы, выбранные его эрдельтерьером — увлечённым ботаником, не имеющим чувства времени. Прежняя жизнь фотографа супермоделей на Неделе моды в Нью-Йорке, включая сестёр Хадид, придаёт его пастельным рисункам ощущение движения. Он черпает вдохновение в годах учёбы в Parsons, где занимался у Джеймса Ромбергера — художника канона Ист-Виллиджа наряду с Баскией, Войнаровичем и Макгинли. (Перевод с английского)",
+    "de": "Freddys Serie The Horticulture Gala vereint surreale Figuren und Blumen, ausgewählt von seinem Airedale Terrier, einem begeisterten Botaniker ohne Zeitgefühl. Sein früheres Leben als Fotograf von Supermodels auf der New York Fashion Week, darunter die Hadids, prägt die Bewegung seiner Pastellzeichnungen. Inspiration schöpft er aus seiner Zeit an der Parsons, wo er bei James Romberger studierte, einem Künstler des East-Village-Kanons neben Basquiat, Wojnarowicz und McGinley. (Aus dem Englischen übersetzt)",
+    "fr": "La série The Horticulture Gala de Freddy réunit des personnages surréalistes et des fleurs choisies par son Airedale terrier, botaniste enthousiaste sans aucune notion du temps. Son ancienne vie de photographe de mannequins à la Fashion Week de New York, dont les Hadid, nourrit le mouvement de ses dessins au pastel. Il puise son inspiration dans ses années à Parsons, où il a étudié avec James Romberger, artiste du canon de l'East Village aux côtés de Basquiat, Wojnarowicz et McGinley. (Traduit de l'anglais)",
+    "es": "La serie The Horticulture Gala de Freddy reúne personajes surrealistas y flores elegidas por su airedale terrier, un botánico entusiasta sin noción del tiempo. Su vida anterior fotografiando supermodelos en la Semana de la Moda de Nueva York, incluidas las Hadid, da movimiento a sus dibujos al pastel. Se inspira en su etapa en Parsons, donde estudió con James Romberger, artista del canon del East Village junto a Basquiat, Wojnarowicz y McGinley. (Traducido del inglés)",
+    "it": "La serie The Horticulture Gala di Freddy riunisce personaggi surreali e fiori scelti dal suo Airedale terrier, un botanico entusiasta senza alcun senso del tempo. La sua vita precedente da fotografo di top model alla New York Fashion Week, tra cui le Hadid, dà movimento ai suoi disegni a pastello. Trae ispirazione dagli anni alla Parsons, dove ha studiato con James Romberger, artista del canone dell'East Village accanto a Basquiat, Wojnarowicz e McGinley. (Tradotto dall'inglese)",
+    "pt": "A série The Horticulture Gala de Freddy reúne personagens surreais e flores escolhidas pelo seu airedale terrier, um botânico entusiasta sem noção do tempo. A sua vida anterior a fotografar supermodelos na Semana da Moda de Nova Iorque, incluindo as Hadid, dá movimento aos seus desenhos a pastel. Inspira-se nos anos na Parsons, onde estudou com James Romberger, artista do cânone do East Village ao lado de Basquiat, Wojnarowicz e McGinley. (Traduzido do inglês)",
+    "nl": "Freddy's serie The Horticulture Gala brengt surrealistische personages samen met bloemen die zijn gekozen door zijn airedaleterriër, een enthousiaste botanicus zonder enig tijdsbesef. Zijn vroegere leven als fotograaf van supermodellen op de New York Fashion Week, onder wie de Hadids, geeft zijn pasteltekeningen beweging. Hij haalt inspiratie uit zijn tijd op Parsons, waar hij studeerde bij James Romberger, een kunstenaar uit de East Village-canon naast Basquiat, Wojnarowicz en McGinley. (Vertaald uit het Engels)",
+    "pl": "Seria Freddy'ego The Horticulture Gala łączy surrealistyczne postacie z kwiatami wybranymi przez jego airedale teriera — zapalonego botanika bez poczucia czasu. Dawne życie fotografa supermodelek na New York Fashion Week, w tym sióstr Hadid, nadaje jego rysunkom pastelami poczucie ruchu. Inspiracji szuka w latach w Parsons, gdzie uczył się u Jamesa Rombergera, artysty kanonu East Village obok Basquiata, Wojnarowicza i McGinleya. (Przetłumaczono z angielskiego)",
+    "ja": "フレディのシリーズ「The Horticulture Gala」は、シュールなキャラクターたちと、時間の感覚をまったく持たない熱心な植物学者――彼のエアデール・テリア――が選んだ花々を組み合わせた作品群です。ニューヨーク・ファッションウィークでハディッド姉妹をはじめとするスーパーモデルを撮影していた経歴が、パステル画の躍動感に生きています。パーソンズ時代に、バスキア、ヴォイナロヴィッチ、マッギンレーと並ぶイースト・ヴィレッジの画家ジェームズ・ロンバーガーに師事した経験からも着想を得ています。 （英語からの翻訳）",
+    "ko": "프레디의 연작 「The Horticulture Gala」는 초현실적인 캐릭터들과, 시간 개념이 전혀 없는 열정적인 식물학자인 그의 에어데일 테리어가 고른 꽃들을 한데 모읍니다. 뉴욕 패션위크에서 하디드 자매를 비롯한 슈퍼모델들을 촬영하던 지난날이 파스텔 드로잉의 움직임에 녹아 있습니다. 그는 파슨스 시절에서 영감을 얻는데, 그곳에서 바스키아, 보이나로비치, 맥긴리와 함께 이스트 빌리지 계보에 속한 작가 제임스 롬버거에게 배웠습니다. (영어 원문 번역)",
+    "ar": "تجمع سلسلة فريدي «The Horticulture Gala» شخصيات سريالية وأزهارًا اختارها كلبه من فصيلة إيرديل تيرير، عالم نبات متحمس لا يعرف للوقت معنى. وتمنح حياته السابقة في تصوير عارضات الأزياء في أسبوع الموضة بنيويورك، ومنهن الأختان حديد، رسوماته بالباستيل إحساسًا بالحركة. ويستلهم من سنواته في بارسونز، حيث درس على يد جيمس رومبرغر، أحد فناني إيست فيليدج إلى جانب باسكيات وفوينارويتش وماكجينلي. (مترجم من الإنجليزية)"
+   }
+  },
+  {
    "id": "quinn-brookes",
    "type": "painting",
    "country": "GB",
