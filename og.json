@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "featured": "nicholas-chistiakov",
  "works": [
   {
@@ -41,6 +41,46 @@
     "ja": "「Solar Milk」シリーズは、太陽の光から生まれる食べ物という発想から生まれました。木々が動かずとも誰も傷つけずに生きられるなら、人間にもできるはずです。人類はいつか不老不死に到達し、チアオの考えでは、誰も傷つけない食べ物こそが倫理的な不老不死の鍵です。点描の技法は原子や分子を思い起こさせるために選ばれ、ジャズのような構図が花の形を描き出し、穏やかで前向きなイメージをつくっています。",
     "ko": "Solar Milk 시리즈는 햇빛으로 만들어지는 음식이라는 아이디어에서 시작되었습니다. 나무가 한자리에 머물면서도 누구도 해치지 않고 살 수 있다면, 인간도 그럴 수 있어야 합니다. 인류는 언젠가 불멸에 이를 것이고, 치아오는 잔인함 없는 음식이 윤리적인 불멸의 열쇠라고 생각합니다. 점묘 기법은 원자와 분자를 떠올리게 하려고 선택했으며, 재즈 같은 구성은 꽃의 형태를 그려 내어 목가적이고 긍정적인 이미지를 만듭니다.",
     "ar": "استُلهمت سلسلة Solar Milk من فكرة غذاء يُصنع من ضوء الشمس. فإذا كانت الأشجار قادرة على العيش ساكنة دون أن تؤذي أحدًا، فينبغي أن يقدر البشر على ذلك أيضًا. سيبلغ الإنسان يومًا الخلود، ويرى تشياو أن الغذاء الخالي من القسوة هو مفتاح الخلود الأخلاقي. اختيرت التقنية التنقيطية لتذكّرنا بالذرات والجزيئات، فيما يستحضر التكوين ذو الإيقاع الجازي أشكالًا زهرية، فيخلق صورة مثالية وإيجابية."
+   }
+  },
+  {
+   "id": "quinn-brookes",
+   "type": "painting",
+   "country": "GB",
+   "img": "og/quinn-brookes.webp",
+   "avatar": "og/quinn-brookes-avatar.webp",
+   "handle": "@illustration.qb",
+   "name": "Quinn Brookes",
+   "url": "https://www.tiktok.com/@illustration.qb",
+   "title": {
+    "en": "Sir Breadstick",
+    "de": "Sir Breadstick",
+    "nl": "Sir Breadstick",
+    "pl": "Sir Breadstick",
+    "tr": "Sör Breadstick",
+    "ru": "Сэр Брэдстик",
+    "fr": "Sir Breadstick",
+    "es": "Sir Breadstick",
+    "it": "Sir Breadstick",
+    "pt": "Sir Breadstick",
+    "ja": "サー・ブレッドスティック",
+    "ko": "브레드스틱 경",
+    "ar": "السير بريدستيك"
+   },
+   "story": {
+    "en": "Pigeons always inspire me. They're such marvellous, intelligent creatures, and they've always been there for me, especially when humans haven't. I spotted this wonderfully rotund pigeon on an early morning walk, and he was too beautiful not to capture in art. After some debate during a live stream about what to name him, we settled on Breadstick, which I think suits him perfectly.",
+    "tr": "Güvercinler bana hep ilham verir. Harika ve zeki canlılardır; özellikle insanlar yanımda olmadığında hep yanımda oldular. Bu muhteşem tombul güvercini sabah erken bir yürüyüşte gördüm; sanata dökmemek için fazla güzeldi. Bir canlı yayında ona ne isim vereceğimizi tartıştıktan sonra Breadstick'te karar kıldık. Bence ona çok yakışıyor.",
+    "ru": "Голуби всегда меня вдохновляют. Это удивительные и умные существа, и они всегда были рядом со мной, особенно когда рядом не было людей. Этого восхитительно круглого голубя я заметила на ранней утренней прогулке — он был слишком красив, чтобы его не нарисовать. После споров на стриме о том, как его назвать, мы остановились на имени Брэдстик, и, по-моему, оно ему очень идёт.",
+    "de": "Tauben inspirieren mich immer. Sie sind so wunderbare, intelligente Geschöpfe und waren immer für mich da, besonders wenn Menschen es nicht waren. Diese herrlich rundliche Taube habe ich bei einem frühen Morgenspaziergang entdeckt – sie war zu schön, um sie nicht in einem Bild festzuhalten. Nach einiger Diskussion in einem Livestream haben wir sie Breadstick genannt, was perfekt zu ihr passt.",
+    "fr": "Les pigeons m'inspirent toujours. Ce sont des créatures merveilleuses et intelligentes, et ils ont toujours été là pour moi, surtout quand les humains ne l'étaient pas. J'ai repéré ce pigeon merveilleusement dodu lors d'une promenade matinale : il était trop beau pour ne pas être peint. Après un débat en live sur son nom, nous avons choisi Breadstick, qui lui va à merveille.",
+    "es": "Las palomas siempre me inspiran. Son criaturas maravillosas e inteligentes, y siempre han estado ahí para mí, sobre todo cuando las personas no. Vi a esta paloma maravillosamente rechoncha en un paseo temprano por la mañana y era demasiado bonita para no pintarla. Tras debatir en un directo qué nombre ponerle, nos quedamos con Breadstick, que creo que le queda perfecto.",
+    "it": "I piccioni mi ispirano sempre. Sono creature meravigliose e intelligenti, e ci sono sempre stati per me, soprattutto quando le persone non c'erano. Ho visto questo piccione meravigliosamente paffuto durante una passeggiata all'alba ed era troppo bello per non ritrarlo. Dopo un po' di discussione in una live su come chiamarlo, abbiamo scelto Breadstick, che secondo me gli sta benissimo.",
+    "pt": "Os pombos inspiram-me sempre. São criaturas maravilhosas e inteligentes, e sempre estiveram lá para mim, sobretudo quando as pessoas não estiveram. Vi este pombo maravilhosamente rechonchudo num passeio de manhã cedo e era bonito demais para não o pintar. Depois de algum debate numa live sobre o nome, ficámos com Breadstick, que acho que lhe assenta na perfeição.",
+    "nl": "Duiven inspireren me altijd. Het zijn zulke prachtige, slimme wezens, en ze zijn er altijd voor me geweest, vooral wanneer mensen dat niet waren. Deze heerlijk ronde duif zag ik tijdens een vroege ochtendwandeling, en hij was te mooi om niet vast te leggen. Na wat discussie tijdens een livestream over zijn naam kozen we voor Breadstick, wat hem volgens mij perfect past.",
+    "pl": "Gołębie zawsze mnie inspirują. To cudowne, inteligentne stworzenia, które zawsze przy mnie były, zwłaszcza gdy nie było ludzi. Tego wspaniale okrągłego gołębia zauważyłam podczas porannego spaceru – był zbyt piękny, by go nie namalować. Po dyskusji na transmisji na żywo, jak go nazwać, zdecydowaliśmy się na Breadstick, co moim zdaniem idealnie do niego pasuje.",
+    "ja": "ハトにはいつもインスピレーションをもらっています。驚くほど賢くすばらしい生き物で、特に人が寄り添ってくれなかったとき、いつもそばにいてくれました。このまんまるなハトは早朝の散歩で見つけました。描かずにはいられないほど美しかったのです。ライブ配信で名前をみんなで相談し、「ブレッドスティック」に決めました。彼にぴったりだと思います。",
+    "ko": "비둘기는 늘 제게 영감을 줍니다. 정말 멋지고 영리한 생명체이고, 특히 사람들이 곁에 없을 때 언제나 제 곁에 있어 주었죠. 이 사랑스럽게 통통한 비둘기는 이른 아침 산책길에서 만났는데, 그림으로 남기지 않기엔 너무 아름다웠어요. 라이브 방송에서 이름을 두고 이야기를 나눈 끝에 '브레드스틱'으로 정했는데, 정말 잘 어울린다고 생각해요.",
+    "ar": "الحمام يلهمني دائمًا. إنه كائنات رائعة وذكية، وقد كان دائمًا بجانبي، خاصة حين لم يكن البشر كذلك. رأيت هذه الحمامة الممتلئة الرائعة في نزهة صباحية باكرة، وكانت أجمل من ألا أرسمها. وبعد نقاش في بث مباشر حول اسمها، استقررنا على «بريدستيك»، وأظنه يناسبها تمامًا."
    }
   },
   {
