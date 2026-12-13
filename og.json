@@ -84,11 +84,11 @@
    },
    "agent": {
     "img": "og/cg-miller-agent.png",
-    "left": 22,
-    "top": 20,
-    "w": 6,
+    "left": 13,
+    "top": 27,
+    "w": 4.5,
     "op": 1,
-    "diff": "medium"
+    "diff": "hard"
    }
   },
   {
