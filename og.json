@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "featured": "nicholas-chistiakov",
  "works": [
   {
@@ -41,6 +41,54 @@
     "ja": "「Solar Milk」シリーズは、太陽の光から生まれる食べ物という発想から生まれました。木々が動かずとも誰も傷つけずに生きられるなら、人間にもできるはずです。人類はいつか不老不死に到達し、チアオの考えでは、誰も傷つけない食べ物こそが倫理的な不老不死の鍵です。点描の技法は原子や分子を思い起こさせるために選ばれ、ジャズのような構図が花の形を描き出し、穏やかで前向きなイメージをつくっています。",
     "ko": "Solar Milk 시리즈는 햇빛으로 만들어지는 음식이라는 아이디어에서 시작되었습니다. 나무가 한자리에 머물면서도 누구도 해치지 않고 살 수 있다면, 인간도 그럴 수 있어야 합니다. 인류는 언젠가 불멸에 이를 것이고, 치아오는 잔인함 없는 음식이 윤리적인 불멸의 열쇠라고 생각합니다. 점묘 기법은 원자와 분자를 떠올리게 하려고 선택했으며, 재즈 같은 구성은 꽃의 형태를 그려 내어 목가적이고 긍정적인 이미지를 만듭니다.",
     "ar": "استُلهمت سلسلة Solar Milk من فكرة غذاء يُصنع من ضوء الشمس. فإذا كانت الأشجار قادرة على العيش ساكنة دون أن تؤذي أحدًا، فينبغي أن يقدر البشر على ذلك أيضًا. سيبلغ الإنسان يومًا الخلود، ويرى تشياو أن الغذاء الخالي من القسوة هو مفتاح الخلود الأخلاقي. اختيرت التقنية التنقيطية لتذكّرنا بالذرات والجزيئات، فيما يستحضر التكوين ذو الإيقاع الجازي أشكالًا زهرية، فيخلق صورة مثالية وإيجابية."
+   }
+  },
+  {
+   "id": "jason-christie",
+   "type": "painting",
+   "country": "AU",
+   "img": "og/jason-christie.webp",
+   "avatar": "og/jason-christie-avatar.webp",
+   "handle": "@jc.watercolor",
+   "name": "Jason Christie",
+   "url": "https://www.instagram.com/jc.watercolor/",
+   "title": {
+    "en": "Always sunny",
+    "tr": "Hep Güneşli",
+    "ru": "Всегда солнечно",
+    "de": "Immer sonnig",
+    "fr": "Toujours ensoleillé",
+    "es": "Siempre soleado",
+    "it": "Sempre soleggiato",
+    "pt": "Sempre ensolarado",
+    "nl": "Altijd zonnig",
+    "pl": "Zawsze słonecznie",
+    "ja": "いつも晴れ",
+    "ko": "언제나 맑음",
+    "ar": "مشمس دائمًا"
+   },
+   "story": {
+    "en": "I wanted to capture the feeling of looking out into a bright morning from the cool shade of a tree. The greens against the orange brickwork create a lively contrast, and the strong light brings a nice warmth as it bounces off the architecture and foliage.",
+    "tr": "Bir ağacın serin gölgesinden aydınlık bir sabaha bakmanın hissini yakalamak istedim. Turuncu tuğlaların önündeki yeşiller canlı bir karşıtlık yaratıyor; güçlü ışık da binalara ve yapraklara çarpıp yansırken resme hoş bir sıcaklık katıyor.",
+    "ru": "Мне хотелось передать ощущение, когда смотришь из прохладной тени дерева на яркое утро. Зелень на фоне оранжевого кирпича создаёт живой контраст, а яркий свет, отражаясь от зданий и листвы, дарит приятное тепло.",
+    "de": "Ich wollte das Gefühl einfangen, aus dem kühlen Schatten eines Baumes in einen hellen Morgen hinauszuschauen. Das Grün vor dem orangefarbenen Backstein erzeugt einen lebendigen Kontrast, und das kräftige Licht bringt eine schöne Wärme, wenn es von Architektur und Laub zurückgeworfen wird.",
+    "fr": "J'ai voulu saisir la sensation de regarder un matin lumineux depuis l'ombre fraîche d'un arbre. Les verts contre la brique orangée créent un contraste vivant, et la lumière intense apporte une belle chaleur en se reflétant sur l'architecture et le feuillage.",
+    "es": "Quise captar la sensación de contemplar una mañana luminosa desde la sombra fresca de un árbol. Los verdes sobre el ladrillo anaranjado crean un contraste vivo, y la luz intensa aporta una agradable calidez al rebotar en la arquitectura y el follaje.",
+    "it": "Volevo catturare la sensazione di guardare una mattina luminosa dall'ombra fresca di un albero. I verdi contro i mattoni arancioni creano un contrasto vivace, e la luce intensa porta un bel calore riflettendosi sull'architettura e sul fogliame.",
+    "pt": "Quis capturar a sensação de olhar para uma manhã luminosa a partir da sombra fresca de uma árvore. Os verdes contra os tijolos alaranjados criam um contraste vivo, e a luz forte traz um calor agradável ao refletir na arquitetura e na folhagem.",
+    "nl": "Ik wilde het gevoel vangen van vanuit de koele schaduw van een boom uitkijken op een heldere ochtend. Het groen tegen de oranje bakstenen zorgt voor een levendig contrast, en het sterke licht brengt een fijne warmte terwijl het weerkaatst op de gebouwen en het gebladerte.",
+    "pl": "Moim celem było uchwycenie uczucia, gdy z chłodnego cienia drzewa patrzy się na jasny poranek. Zielenie na tle pomarańczowej cegły tworzą żywy kontrast, a mocne światło, odbijając się od architektury i liści, wnosi przyjemne ciepło.",
+    "ja": "木の涼しい陰から明るい朝を眺めるときの感覚を描きたいと思いました。オレンジ色のレンガに映える緑が生き生きとしたコントラストを生み、強い光が建物や木の葉に反射して、心地よい温かさをもたらしています。",
+    "ko": "나무의 시원한 그늘에서 환한 아침을 내다보는 느낌을 담고 싶었습니다. 주황빛 벽돌을 배경으로 한 초록빛이 생기 있는 대비를 이루고, 강한 빛이 건물과 나뭇잎에 반사되며 기분 좋은 따스함을 더해 줍니다.",
+    "ar": "أردت أن ألتقط إحساس التطلع إلى صباح مشرق من ظل شجرة بارد. يخلق الأخضر أمام الطوب البرتقالي تباينًا حيويًا، ويضفي الضوء القوي دفئًا جميلًا وهو ينعكس على المباني وأوراق الشجر."
+   },
+   "agent": {
+    "img": "og/jason-christie-agent.png",
+    "left": 14,
+    "top": 22,
+    "w": 6,
+    "op": 1,
+    "diff": "medium"
    }
   },
   {
