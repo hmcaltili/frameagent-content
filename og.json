@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "featured": "nicholas-chistiakov",
  "works": [
   {
@@ -41,6 +41,54 @@
     "ja": "「Solar Milk」シリーズは、太陽の光から生まれる食べ物という発想から生まれました。木々が動かずとも誰も傷つけずに生きられるなら、人間にもできるはずです。人類はいつか不老不死に到達し、チアオの考えでは、誰も傷つけない食べ物こそが倫理的な不老不死の鍵です。点描の技法は原子や分子を思い起こさせるために選ばれ、ジャズのような構図が花の形を描き出し、穏やかで前向きなイメージをつくっています。",
     "ko": "Solar Milk 시리즈는 햇빛으로 만들어지는 음식이라는 아이디어에서 시작되었습니다. 나무가 한자리에 머물면서도 누구도 해치지 않고 살 수 있다면, 인간도 그럴 수 있어야 합니다. 인류는 언젠가 불멸에 이를 것이고, 치아오는 잔인함 없는 음식이 윤리적인 불멸의 열쇠라고 생각합니다. 점묘 기법은 원자와 분자를 떠올리게 하려고 선택했으며, 재즈 같은 구성은 꽃의 형태를 그려 내어 목가적이고 긍정적인 이미지를 만듭니다.",
     "ar": "استُلهمت سلسلة Solar Milk من فكرة غذاء يُصنع من ضوء الشمس. فإذا كانت الأشجار قادرة على العيش ساكنة دون أن تؤذي أحدًا، فينبغي أن يقدر البشر على ذلك أيضًا. سيبلغ الإنسان يومًا الخلود، ويرى تشياو أن الغذاء الخالي من القسوة هو مفتاح الخلود الأخلاقي. اختيرت التقنية التنقيطية لتذكّرنا بالذرات والجزيئات، فيما يستحضر التكوين ذو الإيقاع الجازي أشكالًا زهرية، فيخلق صورة مثالية وإيجابية."
+   }
+  },
+  {
+   "id": "cg-miller",
+   "type": "painting",
+   "country": "US",
+   "img": "og/cg-miller.webp",
+   "avatar": "og/cg-miller-avatar.webp",
+   "handle": "@cgmillerart",
+   "name": "CG Miller",
+   "url": "https://www.instagram.com/cgmillerart/",
+   "title": {
+    "en": "Surrender",
+    "tr": "Teslimiyet",
+    "ru": "Смирение",
+    "de": "Hingabe",
+    "fr": "Abandon",
+    "es": "Rendición",
+    "it": "Resa",
+    "pt": "Rendição",
+    "nl": "Overgave",
+    "pl": "Poddanie",
+    "ja": "委ね",
+    "ko": "내려놓음",
+    "ar": "استسلام"
+   },
+   "story": {
+    "en": "This work is a modern take on Jacob wrestling with the Angel of the Lord in the Bible. Instead, we have an everyman, you or me, wrestling with the Lord: working through our anger, distrust, confusion and doubt, and refusing to let go.",
+    "tr": "Bu eser, Kitab-ı Mukaddes'te Yakup'un Rab'bin meleğiyle güreşmesine modern bir yorum getiriyor. Burada ise sıradan bir insan, sen ya da ben, Rab ile güreşiyor: öfkemizle, güvensizliğimizle, kafa karışıklığımızla ve şüphelerimizle boğuşuyor ve bırakmayı reddediyoruz.",
+    "ru": "Эта работа — современное прочтение библейского сюжета о борьбе Иакова с Ангелом Господним. Здесь же обычный человек, ты или я, борется с Господом: переживая свой гнев, недоверие, растерянность и сомнения и отказываясь отпустить.",
+    "de": "Dieses Werk ist eine moderne Deutung von Jakobs Kampf mit dem Engel des Herrn aus der Bibel. Stattdessen ringt hier ein ganz gewöhnlicher Mensch, du oder ich, mit dem Herrn: Wir arbeiten uns durch Wut, Misstrauen, Verwirrung und Zweifel und weigern uns, loszulassen.",
+    "fr": "Cette œuvre revisite de façon moderne le combat de Jacob avec l'ange du Seigneur dans la Bible. Ici, c'est un homme ordinaire, toi ou moi, qui lutte avec le Seigneur : traversant notre colère, notre méfiance, notre confusion et nos doutes, et refusant de lâcher prise.",
+    "es": "Esta obra es una versión moderna de Jacob luchando con el ángel del Señor en la Biblia. En cambio, aquí tenemos a una persona común, tú o yo, luchando con el Señor: atravesando nuestra ira, desconfianza, confusión y duda, y negándonos a soltar.",
+    "it": "Quest'opera è una rilettura moderna della lotta di Giacobbe con l'angelo del Signore nella Bibbia. Qui invece c'è una persona qualunque, tu o io, che lotta con il Signore: attraversando rabbia, sfiducia, confusione e dubbio, e rifiutandosi di lasciare la presa.",
+    "pt": "Esta obra é uma releitura moderna de Jacó lutando com o Anjo do Senhor na Bíblia. Em vez disso, temos uma pessoa comum, você ou eu, lutando com o Senhor: atravessando nossa raiva, desconfiança, confusão e dúvida, e nos recusando a soltar.",
+    "nl": "Dit werk is een moderne interpretatie van Jakob die in de Bijbel worstelt met de engel van de Heer. Hier worstelt in plaats daarvan een gewoon mens, jij of ik, met de Heer: we werken ons door woede, wantrouwen, verwarring en twijfel heen en weigeren los te laten.",
+    "pl": "To dzieło to współczesne spojrzenie na biblijną walkę Jakuba z Aniołem Pańskim. Tutaj jednak z Panem zmaga się zwykły człowiek, ty albo ja: przepracowujemy gniew, nieufność, zagubienie i zwątpienie, nie chcąc odpuścić.",
+    "ja": "この作品は、聖書に描かれたヤコブと主の御使いとの格闘を現代的に解釈したものです。ここで主と格闘しているのは、あなたや私のようなごく普通の人。怒りや不信、混乱や疑いと向き合いながら、決して手を放そうとしません。",
+    "ko": "이 작품은 성경 속 야곱이 주의 사자와 씨름하는 장면을 현대적으로 재해석한 것입니다. 여기서는 당신이나 나 같은 평범한 사람이 주님과 씨름합니다. 분노와 불신, 혼란과 의심을 헤쳐 나가며 끝내 놓지 않으려 합니다.",
+    "ar": "هذا العمل قراءة معاصرة لصراع يعقوب مع ملاك الرب في الكتاب المقدس. لكن هنا نرى إنسانًا عاديًا، أنت أو أنا، يصارع الرب: نواجه غضبنا وعدم ثقتنا وحيرتنا وشكوكنا، ونرفض أن نترك."
+   },
+   "agent": {
+    "img": "og/cg-miller-agent.png",
+    "left": 22,
+    "top": 20,
+    "w": 6,
+    "op": 1,
+    "diff": "medium"
    }
   },
   {
