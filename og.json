@@ -44,6 +44,54 @@
    }
   },
   {
+   "id": "leonardo-carnevali",
+   "type": "digital",
+   "country": "IT",
+   "img": "og/leonardo-carnevali.webp",
+   "avatar": "og/leonardo-carnevali-avatar.webp",
+   "handle": "@_leonardo_carnevali_",
+   "name": "Leonardo Carnevali",
+   "url": "https://www.instagram.com/_leonardo_carnevali_/",
+   "title": {
+    "en": "Hell",
+    "tr": "Cehennem",
+    "ru": "Ад",
+    "de": "Hölle",
+    "fr": "Enfer",
+    "es": "Infierno",
+    "it": "Inferno",
+    "pt": "Inferno",
+    "nl": "Hel",
+    "pl": "Piekło",
+    "ja": "地獄",
+    "ko": "지옥",
+    "ar": "الجحيم"
+   },
+   "story": {
+    "en": "Inspired by decay and the fragility of the body.",
+    "tr": "Çürümeden ve bedenin kırılganlığından ilham alındı.",
+    "ru": "Вдохновлено увяданием и хрупкостью тела.",
+    "de": "Inspiriert vom Verfall und der Zerbrechlichkeit des Körpers.",
+    "fr": "Inspiré par la décomposition et la fragilité du corps.",
+    "es": "Inspirado en la decadencia y la fragilidad del cuerpo.",
+    "it": "Ispirato dalla carne putrefatta.",
+    "pt": "Inspirado na decadência e na fragilidade do corpo.",
+    "nl": "Geïnspireerd door verval en de kwetsbaarheid van het lichaam.",
+    "pl": "Inspirowane rozkładem i kruchością ciała.",
+    "ja": "朽ちていくものと、身体のはかなさから着想を得た作品。",
+    "ko": "소멸과 육체의 연약함에서 영감을 받았습니다.",
+    "ar": "مستوحى من الفناء وهشاشة الجسد."
+   },
+   "agent": {
+    "img": "og/leonardo-carnevali-agent.png",
+    "left": 9,
+    "top": 63,
+    "w": 5,
+    "op": 1,
+    "diff": "hard"
+   }
+  },
+  {
    "id": "cg-miller",
    "type": "painting",
    "country": "US",
