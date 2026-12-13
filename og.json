@@ -84,9 +84,9 @@
    },
    "agent": {
     "img": "og/leonardo-carnevali-agent.png",
-    "left": 9,
-    "top": 63,
-    "w": 5,
+    "left": 8.49,
+    "top": 62.67,
+    "w": 5.9,
     "op": 1,
     "diff": "hard"
    }
