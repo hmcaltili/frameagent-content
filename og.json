@@ -1,7 +1,7 @@
 {
  "v": 1,
  "updated": "2026-12-14",
- "featured": "nicholas-chistiakov",
+ "featured": "erva-side",
  "works": [
   {
    "id": "nicholas-chistiakov",
@@ -584,6 +584,14 @@
     "ja": "会話のあとに残るものについて。",
     "ko": "대화가 끝난 뒤에 남는 것들에 대하여.",
     "ar": "عمّا يبقى بعد محادثة."
+   },
+   "agent": {
+    "img": "og/erva-side-agent.png",
+    "left": 76,
+    "top": 33,
+    "w": 4,
+    "op": 1,
+    "diff": "hard"
    }
   }
  ]
