@@ -44,6 +44,54 @@
    }
   },
   {
+   "id": "g-h",
+   "type": "painting",
+   "country": "US",
+   "img": "og/g-h.webp",
+   "avatar": "og/g-h-avatar.webp",
+   "handle": "@solitaryactivity",
+   "name": "g.h.",
+   "url": "https://www.youtube.com/@solitaryactivity/videos",
+   "title": {
+    "en": "Face 2",
+    "tr": "Yüz 2",
+    "ru": "Лицо 2",
+    "de": "Gesicht 2",
+    "fr": "Visage 2",
+    "es": "Rostro 2",
+    "it": "Volto 2",
+    "pt": "Rosto 2",
+    "nl": "Gezicht 2",
+    "pl": "Twarz 2",
+    "ja": "顔 2",
+    "ko": "얼굴 2",
+    "ar": "وجه 2"
+   },
+   "story": {
+    "en": "Delimited, shifting. From total unconsciousness, which contains everything. Someone can see this and see their own awareness in it, hidden, in every slow sentiment.",
+    "tr": "Sınırlı, değişken. Her şeyi içinde barındıran mutlak bilinçsizlikten. Biri buna bakıp kendi farkındalığını görebilir; her ağır duygunun içinde saklı.",
+    "ru": "Ограниченное, меняющееся. Из полного бессознательного, в котором содержится всё. Кто-то может взглянуть на это и увидеть в нём собственное осознание, скрытое в каждом медленном чувстве.",
+    "de": "Begrenzt, wandelbar. Aus dem völligen Unbewussten, das alles enthält. Jemand kann dies sehen und darin sein eigenes Bewusstsein erkennen, verborgen in jedem langsamen Gefühl.",
+    "fr": "Délimité, mouvant. Issu de l'inconscience totale, qui contient tout. Quelqu'un peut le voir et y reconnaître sa propre conscience, cachée dans chaque lent sentiment.",
+    "es": "Delimitado, cambiante. Desde la inconsciencia total, que lo contiene todo. Alguien puede verlo y reconocer en él su propia conciencia, oculta en cada sentimiento lento.",
+    "it": "Delimitato, mutevole. Dall'inconscio totale, che contiene tutto. Qualcuno può guardarlo e vedervi la propria consapevolezza, nascosta in ogni lento sentimento.",
+    "pt": "Delimitado, mutável. Da inconsciência total, que contém tudo. Alguém pode ver isto e reconhecer nele a própria consciência, escondida em cada sentimento lento.",
+    "nl": "Begrensd, veranderlijk. Uit het totale onbewuste, dat alles bevat. Iemand kan dit zien en er het eigen bewustzijn in herkennen, verborgen in elk langzaam gevoel.",
+    "pl": "Ograniczone, zmienne. Z całkowitej nieświadomości, która zawiera wszystko. Ktoś może na to spojrzeć i dostrzec w tym własną świadomość, ukrytą w każdym powolnym uczuciu.",
+    "ja": "区切られ、移ろうもの。すべてを内包する完全な無意識から。見る人はそこに自分自身の意識を見いだすかもしれない。ゆるやかな感情の一つひとつに隠れて。",
+    "ko": "경계 지어지고, 변해 가는 것. 모든 것을 품은 완전한 무의식에서. 누군가는 이것을 보며 그 안에 숨은 자신의 의식을, 느린 감정 하나하나 속에서 발견할 수 있습니다.",
+    "ar": "محدود ومتحوّل. من اللاوعي الكامل الذي يحتوي كل شيء. قد يرى أحدهم هذا فيجد فيه وعيه الخاص، مختبئًا في كل شعور بطيء."
+   },
+   "agent": {
+    "img": "og/g-h-agent.png",
+    "left": 66,
+    "top": 76,
+    "w": 4.5,
+    "op": 1,
+    "diff": "hard"
+   }
+  },
+  {
    "id": "leonardo-carnevali",
    "type": "digital",
    "country": "IT",
