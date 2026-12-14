@@ -785,6 +785,54 @@
     "op": 1,
     "diff": "medium"
    }
+  },
+  {
+   "id": "vanessa-horvathova",
+   "type": "painting",
+   "country": "SK",
+   "img": "og/vanessa-horvathova.webp",
+   "avatar": "og/vanessa-horvathova-avatar.webp",
+   "handle": "@paintbyv",
+   "name": "Vanessa Horvathova",
+   "url": "https://www.tiktok.com/@paintbyv",
+   "title": {
+    "en": "The Big Stretch",
+    "tr": "Büyük Esneme",
+    "ru": "Большая растяжка",
+    "de": "Die große Dehnung",
+    "fr": "Le grand étirement",
+    "es": "El gran estiramiento",
+    "it": "Il grande allungamento",
+    "pt": "O grande alongamento",
+    "nl": "De grote rek",
+    "pl": "Wielkie rozciąganie",
+    "ja": "大きなのび",
+    "ko": "커다란 기지개",
+    "ar": "التمدّد الكبير"
+   },
+   "story": {
+    "en": "I got the idea from yoga and thought it would be fun to imagine cats doing their own little stretches. This piece is a part of a collection inspired by their cute poses.",
+    "tr": "Fikir yogadan geldi; kedilerin kendi küçük esneme hareketlerini yaptığını hayal etmenin eğlenceli olacağını düşündüm. Bu eser, onların sevimli pozlarından ilham alan bir koleksiyonun parçası.",
+    "ru": "Идея пришла ко мне из йоги: мне показалось забавным представить, как кошки делают свою маленькую растяжку. Эта работа — часть коллекции, вдохновлённой их милыми позами.",
+    "de": "Die Idee kam mir beim Yoga, und ich fand es lustig, mir Katzen bei ihren eigenen kleinen Dehnübungen vorzustellen. Dieses Werk ist Teil einer Sammlung, die von ihren süßen Posen inspiriert ist.",
+    "fr": "L'idée m'est venue du yoga : j'ai trouvé amusant d'imaginer des chats faisant leurs propres petits étirements. Cette œuvre fait partie d'une collection inspirée par leurs poses adorables.",
+    "es": "La idea me vino del yoga y pensé que sería divertido imaginar a los gatos haciendo sus propios estiramientos. Esta obra forma parte de una colección inspirada en sus adorables posturas.",
+    "it": "L'idea mi è venuta dallo yoga: mi è sembrato divertente immaginare i gatti mentre fanno i loro piccoli allungamenti. Quest'opera fa parte di una collezione ispirata alle loro pose adorabili.",
+    "pt": "A ideia veio da ioga e achei que seria divertido imaginar gatos fazendo os seus próprios alongamentos. Esta obra faz parte de uma coleção inspirada nas suas poses fofas.",
+    "nl": "Het idee kwam uit yoga: het leek me leuk om me katten voor te stellen die hun eigen kleine rekoefeningen doen. Dit werk maakt deel uit van een collectie geïnspireerd op hun schattige houdingen.",
+    "pl": "Pomysł przyszedł mi z jogi – wydało mi się zabawne wyobrazić sobie koty robiące własne małe rozciąganie. To dzieło jest częścią kolekcji inspirowanej ich uroczymi pozami.",
+    "ja": "ヨガから着想を得て、猫たちが自分なりの小さなストレッチをしている姿を想像したら楽しいと思いました。この作品は、猫たちのかわいいポーズに着想を得たコレクションの一枚です。",
+    "ko": "요가에서 아이디어를 얻었고, 고양이들이 저마다의 작은 스트레칭을 하는 모습을 상상하면 재미있겠다고 생각했어요. 이 작품은 고양이들의 귀여운 자세에서 영감을 받은 컬렉션의 일부입니다.",
+    "ar": "جاءتني الفكرة من اليوغا، وبدا لي من الممتع تخيّل القطط وهي تؤدي تمارين تمدّدها الصغيرة. هذا العمل جزء من مجموعة مستوحاة من أوضاعها اللطيفة."
+   },
+   "agent": {
+    "img": "og/vanessa-horvathova-agent.png",
+    "left": 61,
+    "top": 53.5,
+    "w": 5,
+    "op": 1,
+    "diff": "medium"
+   }
   }
  ]
 }
