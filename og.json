@@ -44,6 +44,54 @@
    }
   },
   {
+   "id": "ionut-mihai-soare",
+   "type": "painting",
+   "country": "RO",
+   "img": "og/ionut-mihai-soare.webp",
+   "avatar": "og/ionut-mihai-soare-avatar.webp",
+   "handle": "@ionutmihaisoare",
+   "name": "Ionut-Mihai Soare",
+   "url": "https://www.instagram.com/ionutmihaisoare/",
+   "title": {
+    "en": "Quiet woods",
+    "tr": "Sessiz Orman",
+    "ru": "Тихий лес",
+    "de": "Stiller Wald",
+    "fr": "Bois silencieux",
+    "es": "Bosque silencioso",
+    "it": "Bosco silenzioso",
+    "pt": "Bosque silencioso",
+    "nl": "Stil bos",
+    "pl": "Cichy las",
+    "ja": "静かな森",
+    "ko": "고요한 숲",
+    "ar": "الغابة الهادئة"
+   },
+   "story": {
+    "en": "Hidden fears or revelations of self-discovery? The quietness of the forest can hold them all; it depends on what we choose to see. I chose to look through the eyes of my inner child, toward a better, gentler world for us all.",
+    "tr": "Saklı korkular mı, yoksa kendini keşfetmenin getirdiği aydınlanmalar mı? Ormanın sessizliği hepsini barındırabilir; ne görmeyi seçtiğimize bağlı. Ben içimdeki çocuğun gözlerinden, hepimiz için daha iyi ve daha yumuşak bir dünyaya bakmayı seçtim.",
+    "ru": "Скрытые страхи или откровения на пути к себе? Тишина леса может вместить всё это; всё зависит от того, что мы решаем увидеть. Мой выбор — смотреть глазами своего внутреннего ребёнка, в сторону лучшего, более доброго мира для всех нас.",
+    "de": "Verborgene Ängste oder Erkenntnisse der Selbstfindung? Die Stille des Waldes kann sie alle bergen; es hängt davon ab, was wir sehen wollen. Ich habe mich entschieden, mit den Augen meines inneren Kindes zu schauen, hin zu einer besseren, sanfteren Welt für uns alle.",
+    "fr": "Peurs cachées ou révélations sur la découverte de soi ? Le silence de la forêt peut tout contenir ; cela dépend de ce que nous choisissons de voir. J'ai choisi de regarder avec les yeux de mon enfant intérieur, vers un monde meilleur et plus doux pour nous tous.",
+    "es": "¿Miedos ocultos o revelaciones del descubrimiento de uno mismo? La quietud del bosque puede contenerlos todos; depende de lo que elijamos ver. Elegí mirar con los ojos de mi niño interior, hacia un mundo mejor y más amable para todos.",
+    "it": "Paure nascoste o rivelazioni della scoperta di sé? La quiete del bosco può custodirle tutte; dipende da ciò che scegliamo di vedere. Ho scelto di guardare con gli occhi del mio bambino interiore, verso un mondo migliore e più gentile per tutti noi.",
+    "pt": "Medos escondidos ou revelações de autodescoberta? A quietude da floresta pode guardar tudo isso; depende do que escolhemos ver. Escolhi olhar com os olhos da minha criança interior, rumo a um mundo melhor e mais gentil para todos nós.",
+    "nl": "Verborgen angsten of openbaringen van zelfontdekking? De stilte van het bos kan ze allemaal bevatten; het hangt af van wat we willen zien. Ik koos ervoor te kijken door de ogen van mijn innerlijke kind, naar een betere, zachtere wereld voor ons allemaal.",
+    "pl": "Ukryte lęki czy objawienia odkrywania siebie? Cisza lasu może pomieścić je wszystkie; zależy to od tego, co postanowimy zobaczyć. Moim wyborem było spojrzeć oczami wewnętrznego dziecka, w stronę lepszego, łagodniejszego świata dla nas wszystkich.",
+    "ja": "隠れた恐れか、それとも自分を見つける気づきか。森の静けさはそのすべてを抱えることができます。何を見るかは私たち次第です。私は内なる子どもの目で、みんなにとってより良く、よりやさしい世界を見つめることを選びました。",
+    "ko": "숨겨진 두려움일까, 자기 발견의 깨달음일까? 숲의 고요함은 그 모든 것을 품을 수 있습니다. 무엇을 보기로 하느냐에 달려 있죠. 저는 내면의 아이의 눈으로, 우리 모두를 위한 더 좋고 더 다정한 세상을 바라보기로 했습니다.",
+    "ar": "مخاوف خفية أم اكتشافات لمعرفة الذات؟ يمكن لسكون الغابة أن يحتويها جميعًا؛ فالأمر يتوقف على ما نختار أن نراه. اخترتُ أن أنظر بعينَي الطفل الذي في داخلي، نحو عالم أفضل وألطف لنا جميعًا."
+   },
+   "agent": {
+    "img": "og/ionut-mihai-soare-agent.png",
+    "left": 44,
+    "top": 60,
+    "w": 4.5,
+    "op": 1,
+    "diff": "hard"
+   }
+  },
+  {
    "id": "g-h",
    "type": "painting",
    "country": "US",
