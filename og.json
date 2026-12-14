@@ -737,6 +737,54 @@
     "op": 1,
     "diff": "hard"
    }
+  },
+  {
+   "id": "ali-noori",
+   "type": "painting",
+   "country": "IQ",
+   "img": "og/ali-noori.webp",
+   "avatar": "og/ali-noori-avatar.webp",
+   "handle": "@Ali_ak.98",
+   "name": "Ali A.K. Noori",
+   "url": "https://www.instagram.com/ali_ak.98/",
+   "title": {
+    "en": "A moment in time",
+    "tr": "Zamanda bir an",
+    "ru": "Мгновение во времени",
+    "de": "Ein Moment in der Zeit",
+    "fr": "Un instant dans le temps",
+    "es": "Un momento en el tiempo",
+    "it": "Un momento nel tempo",
+    "pt": "Um momento no tempo",
+    "nl": "Een moment in de tijd",
+    "pl": "Chwila w czasie",
+    "ja": "時の一瞬",
+    "ko": "시간 속의 한 순간",
+    "ar": "لحظة في الزمن"
+   },
+   "story": {
+    "en": "Lovely still life work.",
+    "tr": "Güzel bir natürmort çalışması.",
+    "ru": "Прекрасный натюрморт.",
+    "de": "Ein schönes Stillleben.",
+    "fr": "Une belle nature morte.",
+    "es": "Un bello bodegón.",
+    "it": "Una bella natura morta.",
+    "pt": "Uma bela natureza-morta.",
+    "nl": "Een mooi stilleven.",
+    "pl": "Piękna martwa natura.",
+    "ja": "美しい静物画。",
+    "ko": "아름다운 정물화.",
+    "ar": "عمل جميل من الطبيعة الصامتة."
+   },
+   "agent": {
+    "img": "og/ali-noori-agent.png",
+    "left": 6,
+    "top": 74,
+    "w": 5.5,
+    "op": 1,
+    "diff": "medium"
+   }
   }
  ]
 }
