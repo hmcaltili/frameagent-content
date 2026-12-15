@@ -923,11 +923,11 @@
    },
    "agent": {
     "img": "og/mattis-richter-agent.png",
-    "left": 50,
-    "top": 76,
-    "w": 4.5,
+    "left": 50.5,
+    "top": 76.5,
+    "w": 3.6,
     "op": 1,
-    "diff": "medium"
+    "diff": "hard"
    }
   }
  ]
