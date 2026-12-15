@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "featured": "erva-side",
  "works": [
   {
@@ -830,6 +830,54 @@
     "left": 61,
     "top": 53.5,
     "w": 5,
+    "op": 1,
+    "diff": "medium"
+   }
+  },
+  {
+   "id": "sam-luff",
+   "type": "painting",
+   "country": "GB",
+   "img": "og/sam-luff.webp",
+   "avatar": "og/sam-luff-avatar.webp",
+   "handle": "@windup_man",
+   "name": "Sam Luff",
+   "url": "https://www.instagram.com/windup_man/",
+   "title": {
+    "en": "Present Tense",
+    "tr": "Present Tense",
+    "ru": "Present Tense",
+    "de": "Present Tense",
+    "fr": "Present Tense",
+    "es": "Present Tense",
+    "it": "Present Tense",
+    "pt": "Present Tense",
+    "nl": "Present Tense",
+    "pl": "Present Tense",
+    "ja": "Present Tense",
+    "ko": "Present Tense",
+    "ar": "Present Tense"
+   },
+   "story": {
+    "en": "About how tense I feel presently. A year on from the last time I painted Present Tense. Seeing and being aware the patterns become normality.",
+    "tr": "Şu an ne kadar gergin hissettiğimle ilgili. Son kez Present Tense'i resmetmemin üzerinden bir yıl geçti. Kalıpların sıradanlaştığını görmek ve bunun farkında olmak.",
+    "ru": "О том, насколько напряжённо мне сейчас. Прошёл год с прошлой картины «Present Tense». Видеть и осознавать, как шаблоны становятся нормой.",
+    "de": "Darüber, wie angespannt ich mich gerade fühle. Ein Jahr nachdem ich Present Tense zuletzt gemalt habe. Zu sehen und mir bewusst zu sein, dass die Muster zur Normalität werden.",
+    "fr": "Sur la tension que je ressens en ce moment. Un an après la dernière fois où j'ai peint Present Tense. Voir, et en avoir conscience, que les schémas deviennent la normalité.",
+    "es": "Sobre la tensión que siento ahora mismo. Un año después de la última vez que pinté Present Tense. Ver y ser consciente de que los patrones se vuelven normalidad.",
+    "it": "Sulla tensione che sento in questo momento. Un anno dopo l'ultima volta che ho dipinto Present Tense. Vedere ed essere consapevoli che gli schemi diventano normalità.",
+    "pt": "Sobre a tensão que sinto neste momento. Um ano depois da última vez que pintei Present Tense. Ver e ter consciência de que os padrões se tornam normalidade.",
+    "nl": "Over hoe gespannen ik me op dit moment voel. Een jaar nadat ik Present Tense voor het laatst schilderde. Zien en beseffen dat de patronen normaal worden.",
+    "pl": "O tym, jak duże napięcie czuję teraz. Rok po poprzednim obrazie „Present Tense”. Widzieć i mieć świadomość, że schematy stają się normą.",
+    "ja": "今、自分がどれほど張り詰めているかについて。前回「Present Tense」を描いてから一年。パターンが日常になっていくのを見て、それに気づいていること。",
+    "ko": "지금 내가 얼마나 긴장하고 있는지에 대한 그림입니다. 지난번 Present Tense를 그린 지 1년이 지났습니다. 패턴이 일상이 되어가는 것을 보고, 또 그것을 자각하는 것.",
+    "ar": "عن مدى التوتر الذي أشعر به حاليًا. بعد عام من آخر مرة رسمت فيها «Present Tense». أن ترى وتدرك أن الأنماط تصبح هي الوضع الطبيعي."
+   },
+   "agent": {
+    "img": "og/sam-luff-agent.png",
+    "left": 5,
+    "top": 40,
+    "w": 6,
     "op": 1,
     "diff": "medium"
    }
