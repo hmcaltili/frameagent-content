@@ -881,6 +881,54 @@
     "op": 1,
     "diff": "medium"
    }
+  },
+  {
+   "id": "mattis-richter",
+   "type": "painting",
+   "country": "DE",
+   "img": "og/mattis-richter.webp",
+   "avatar": "og/mattis-richter-avatar.webp",
+   "handle": "@mattis.rchtr",
+   "name": "Mattis Richter",
+   "url": "https://www.instagram.com/mattis.rchtr/",
+   "title": {
+    "en": "Traces",
+    "tr": "İzler",
+    "ru": "Следы",
+    "de": "Spuren",
+    "fr": "Traces",
+    "es": "Huellas",
+    "it": "Tracce",
+    "pt": "Vestígios",
+    "nl": "Sporen",
+    "pl": "Ślady",
+    "ja": "痕跡",
+    "ko": "흔적",
+    "ar": "آثار"
+   },
+   "story": {
+    "en": "A solitary marker stands among the trees of a mist-covered landscape. The painting reflects my fascination with how humans have long sought meaning beyond the visible world, interpreting natural phenomena through imagination, myth, and belief. The marker becomes a possible trace of this process, suggesting how we not only assign meaning to our surroundings but also inscribe these interpretations into the landscape itself. What remains is an ambiguous sign.",
+    "tr": "Sisle örtülü bir manzaranın ağaçları arasında yalnız bir işaret duruyor. Resim, insanların doğa olaylarını hayal gücü, mit ve inanç aracılığıyla yorumlayarak görünür dünyanın ötesinde anlam arayışına duyduğum hayranlığı yansıtıyor. İşaret, bu sürecin olası bir izine dönüşüyor; çevremize yalnızca anlam yüklemekle kalmayıp bu yorumları manzaranın kendisine de nasıl kazıdığımızı düşündürüyor. Geriye kalan, belirsiz bir işaret.",
+    "ru": "Одинокий знак стоит среди деревьев в окутанном туманом пейзаже. Картина отражает моё восхищение тем, как люди издавна искали смысл за пределами видимого мира, толкуя явления природы через воображение, мифы и веру. Знак становится возможным следом этого процесса: мы не только наделяем окружающий мир смыслом, но и вписываем эти толкования в сам пейзаж. Остаётся лишь двусмысленный знак.",
+    "de": "Ein einsames Zeichen steht zwischen den Bäumen einer nebelverhangenen Landschaft. Das Bild spiegelt meine Faszination dafür wider, wie Menschen seit jeher Bedeutung jenseits der sichtbaren Welt suchen und Naturphänomene durch Vorstellungskraft, Mythos und Glauben deuten. Das Zeichen wird zur möglichen Spur dieses Prozesses: Wir geben unserer Umgebung nicht nur Bedeutung, sondern schreiben diese Deutungen auch in die Landschaft selbst ein. Was bleibt, ist ein mehrdeutiges Zeichen.",
+    "fr": "Un repère solitaire se dresse parmi les arbres d'un paysage noyé dans la brume. Le tableau reflète ma fascination pour la manière dont les humains cherchent depuis longtemps un sens au-delà du monde visible, interprétant les phénomènes naturels par l'imagination, le mythe et la croyance. Le repère devient une trace possible de ce processus : nous ne donnons pas seulement du sens à ce qui nous entoure, nous inscrivons aussi ces interprétations dans le paysage lui-même. Il reste un signe ambigu.",
+    "es": "Un marcador solitario se alza entre los árboles de un paisaje cubierto de niebla. La pintura refleja mi fascinación por cómo los seres humanos han buscado durante mucho tiempo un sentido más allá del mundo visible, interpretando los fenómenos naturales a través de la imaginación, el mito y la creencia. El marcador se convierte en una posible huella de ese proceso: no solo damos sentido a nuestro entorno, sino que también inscribimos esas interpretaciones en el propio paisaje. Lo que queda es un signo ambiguo.",
+    "it": "Un segno solitario si erge tra gli alberi di un paesaggio avvolto nella nebbia. Il dipinto riflette il mio fascino per il modo in cui gli esseri umani hanno a lungo cercato un significato oltre il mondo visibile, interpretando i fenomeni naturali attraverso l'immaginazione, il mito e la fede. Il segno diventa una possibile traccia di questo processo: non solo attribuiamo significato a ciò che ci circonda, ma iscriviamo queste interpretazioni nel paesaggio stesso. Ciò che resta è un segno ambiguo.",
+    "pt": "Um marco solitário ergue-se entre as árvores de uma paisagem coberta de névoa. A pintura reflete o meu fascínio pela forma como os seres humanos há muito procuram sentido para além do mundo visível, interpretando os fenómenos naturais através da imaginação, do mito e da crença. O marco torna-se um possível vestígio desse processo: não só atribuímos sentido ao que nos rodeia, como inscrevemos essas interpretações na própria paisagem. O que resta é um sinal ambíguo.",
+    "nl": "Een eenzaam teken staat tussen de bomen van een in mist gehuld landschap. Het schilderij weerspiegelt mijn fascinatie voor hoe mensen al lang betekenis zoeken voorbij de zichtbare wereld en natuurverschijnselen duiden via verbeelding, mythe en geloof. Het teken wordt een mogelijk spoor van dat proces: we geven niet alleen betekenis aan onze omgeving, maar schrijven die interpretaties ook in het landschap zelf. Wat overblijft is een dubbelzinnig teken.",
+    "pl": "Samotny znak stoi wśród drzew w spowitym mgłą krajobrazie. Obraz odzwierciedla moją fascynację tym, jak ludzie od dawna szukają sensu poza widzialnym światem, interpretując zjawiska natury poprzez wyobraźnię, mit i wiarę. Znak staje się możliwym śladem tego procesu: nie tylko nadajemy znaczenie otoczeniu, ale też wpisujemy te interpretacje w sam krajobraz. Pozostaje niejednoznaczny znak.",
+    "ja": "霧に包まれた風景の木々のあいだに、ひとつの標がぽつんと立っています。この絵は、人間が想像や神話、信仰を通して自然現象を解釈し、目に見える世界の向こうに意味を求めてきたことへの私の関心を映しています。標はその営みの痕跡かもしれません。私たちは周囲に意味を与えるだけでなく、その解釈を風景そのものに刻み込むのです。残るのは、曖昧なしるしです。",
+    "ko": "안개에 덮인 풍경의 나무들 사이에 외로운 표식 하나가 서 있습니다. 이 그림은 인간이 상상과 신화, 믿음을 통해 자연 현상을 해석하며 보이는 세계 너머의 의미를 오랫동안 찾아온 것에 대한 저의 관심을 담고 있습니다. 표식은 그 과정의 흔적일지도 모릅니다. 우리는 주변에 의미를 부여할 뿐 아니라 그 해석을 풍경 자체에 새겨 넣기도 합니다. 남는 것은 모호한 기호입니다.",
+    "ar": "تقف علامة منفردة بين أشجار منظر يكسوه الضباب. تعكس اللوحة افتتاني بالطريقة التي سعى بها البشر طويلًا إلى المعنى فيما وراء العالم المرئي، مفسّرين الظواهر الطبيعية عبر الخيال والأسطورة والإيمان. تصبح العلامة أثرًا محتملًا لهذه العملية، فنحن لا نمنح محيطنا معنى فحسب، بل ننقش هذه التفسيرات في المنظر الطبيعي نفسه. وما يبقى هو إشارة ملتبسة."
+   },
+   "agent": {
+    "img": "og/mattis-richter-agent.png",
+    "left": 50,
+    "top": 76,
+    "w": 4.5,
+    "op": 1,
+    "diff": "medium"
+   }
   }
  ]
 }
