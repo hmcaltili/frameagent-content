@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.articgamestudio.frameagent",
+      "sha256_cert_fingerprints": [
+        "37:35:F5:BE:56:F9:50:E8:17:18:C8:D5:09:21:F1:BC:A1:CB:A2:81:5B:3F:70:42:97:C7:33:D7:82:86:59:7B"
+      ]
+    }
+  }
+]
