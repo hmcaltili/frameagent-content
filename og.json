@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-21",
  "featured": "erva-side",
  "works": [
   {
@@ -928,6 +928,46 @@
     "w": 3.6,
     "op": 1,
     "diff": "hard"
+   }
+  },
+  {
+   "id": "xueyun-gao",
+   "type": "painting",
+   "country": "CN",
+   "img": "og/xueyun-gao.webp",
+   "avatar": "og/xueyun-gao-avatar.webp",
+   "handle": "@snowcloudink",
+   "name": "Xueyun Gao",
+   "url": "https://www.instagram.com/snowcloudink/",
+   "title": {
+    "tr": "Şelale Kenarındaki Köşk",
+    "en": "The Pavilion by the Falls",
+    "ru": "Павильон у водопада",
+    "de": "Der Pavillon am Wasserfall",
+    "fr": "Le Pavillon près de la cascade",
+    "es": "El pabellón junto a la cascada",
+    "it": "Il padiglione presso la cascata",
+    "pt": "O pavilhão junto à cascata",
+    "nl": "Het paviljoen bij de waterval",
+    "pl": "Pawilon przy wodospadzie",
+    "ja": "滝のほとりの亭",
+    "ko": "폭포 곁의 정자",
+    "ar": "الجناح عند الشلال"
+   },
+   "story": {
+    "tr": "Annem Xueyun 16 yıldır geleneksel Çin mürekkep resmi yapıyor. Bu manzarada küçük bir köşk, bir şelalenin yanında ağaçların altında duruyor; sıcak tonlu Xuan kâğıdına fırça fırça boyandı. Annemin filmleri için tüm fırça ve kâğıt seslerini elle ben üretiyorum; böylece resim hem görülüyor hem duyuluyor.",
+    "en": "My mother Xueyun has painted traditional Chinese ink for 16 years. In this landscape, a small pavilion rests beneath trees beside a waterfall, painted stroke by stroke on warm Xuan paper. I perform every brush and paper sound by hand for her films, so the painting can be heard as well as seen.",
+    "ru": "Моя мама Сюэюнь уже 16 лет пишет в технике традиционной китайской живописи тушью. В этом пейзаже маленький павильон стоит под деревьями у водопада; он написан мазок за мазком на тёплой бумаге сюань. Для её фильмов я вручную исполняю все звуки кисти и бумаги, чтобы картину можно было не только увидеть, но и услышать.",
+    "de": "Meine Mutter Xueyun malt seit 16 Jahren traditionelle chinesische Tuschmalerei. In dieser Landschaft steht ein kleiner Pavillon unter Bäumen neben einem Wasserfall, Strich für Strich auf warmes Xuan-Papier gemalt. Für ihre Filme erzeuge ich jedes Pinsel- und Papiergeräusch von Hand, damit man das Bild nicht nur sehen, sondern auch hören kann.",
+    "fr": "Ma mère Xueyun pratique la peinture traditionnelle chinoise à l'encre depuis 16 ans. Dans ce paysage, un petit pavillon repose sous les arbres, au bord d'une cascade, peint trait après trait sur un papier Xuan aux tons chauds. Pour ses films, je réalise à la main chaque son de pinceau et de papier, afin que la peinture puisse être entendue autant que vue.",
+    "es": "Mi madre, Xueyun, lleva 16 años pintando con tinta china tradicional. En este paisaje, un pequeño pabellón descansa bajo los árboles junto a una cascada, pintado trazo a trazo sobre cálido papel Xuan. Para sus vídeos, interpreto a mano cada sonido del pincel y del papel, para que la pintura pueda oírse además de verse.",
+    "it": "Mia madre Xueyun dipinge a inchiostro con la tecnica tradizionale cinese da 16 anni. In questo paesaggio un piccolo padiglione riposa sotto gli alberi accanto a una cascata, dipinto tratto dopo tratto su calda carta Xuan. Per i suoi video eseguo a mano ogni suono del pennello e della carta, così che il dipinto si possa ascoltare oltre che vedere.",
+    "pt": "Minha mãe, Xueyun, pinta com tinta chinesa tradicional há 16 anos. Nesta paisagem, um pequeno pavilhão repousa sob as árvores ao lado de uma cascata, pintado pincelada a pincelada em papel Xuan de tom quente. Para os vídeos dela, faço à mão cada som do pincel e do papel, para que a pintura possa ser ouvida, além de vista.",
+    "nl": "Mijn moeder Xueyun schildert al 16 jaar met traditionele Chinese inkt. In dit landschap staat een klein paviljoen onder de bomen naast een waterval, streek voor streek geschilderd op warm Xuan-papier. Voor haar films maak ik elk penseel- en papiergeluid met de hand, zodat je het schilderij niet alleen kunt zien, maar ook kunt horen.",
+    "pl": "Moja mama Xueyun od 16 lat maluje tradycyjnym chińskim tuszem. W tym pejzażu mały pawilon stoi pod drzewami obok wodospadu, malowany pociągnięcie po pociągnięciu na ciepłym papierze Xuan. Do jej filmów wszystkie dźwięki pędzla i papieru wykonuję ręcznie, aby obraz można było nie tylko zobaczyć, ale i usłyszeć.",
+    "ja": "母のシュエユン（Xueyun）は16年間、伝統的な中国の水墨画を描いています。この風景では、滝のそばの木々の下に小さな亭がたたずみ、温かみのある宣紙に一筆ずつ描かれています。母の映像のために、筆と紙の音はすべて私が手で演奏しています。絵を見るだけでなく、聴くこともできるように。",
+    "ko": "제 어머니 쉐윈(Xueyun)은 16년 동안 전통 중국 수묵화를 그려 왔습니다. 이 풍경 속에서 작은 정자가 폭포 옆 나무 아래에 자리하고 있으며, 따뜻한 선지 위에 한 획 한 획 그려졌습니다. 어머니의 영상을 위해 붓과 종이의 모든 소리를 제가 손으로 직접 연주합니다. 그림을 보는 것뿐 아니라 들을 수도 있도록요.",
+    "ar": "تمارس والدتي شيويون الرسم الصيني التقليدي بالحبر منذ 16 عامًا. في هذا المنظر الطبيعي يستقر جناح صغير تحت الأشجار بجوار شلال، رُسم ضربةً بعد ضربة على ورق شوان الدافئ. أؤدي بيدي كل أصوات الفرشاة والورق في أفلامها، كي تُسمَع اللوحة كما تُرى."
    }
   }
  ]
