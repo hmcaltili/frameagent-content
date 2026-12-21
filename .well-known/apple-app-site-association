@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["P585GSC2HF.com.articgamestudio.frameagent"],
+        "components": [ { "/": "/c/*", "comment": "Hide & seek challenge links" } ]
+      }
+    ]
+  }
+}

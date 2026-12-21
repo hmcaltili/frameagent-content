@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<base href="/c/">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Can you find my agent? · Frame Agent</title>
+<meta name="description" content="A friend hid a secret agent in a famous painting. Find it as fast as you can.">
+<meta property="og:title" content="Can you find my agent?">
+<meta property="og:description" content="A friend hid a secret agent in Irises. Tap to play, no download needed.">
+<meta property="og:image" content="https://content.articgamestudio.com/c/og/p37.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6814467983">
+<meta name="theme-color" content="#0c0c0c">
+<style>
+@font-face{font-family:'BC';font-weight:500;font-style:italic;font-display:swap;src:url(fonts/barlow-condensed-latin-500-italic.woff2) format('woff2')}
+@font-face{font-family:'BC';font-weight:500;font-style:italic;font-display:swap;src:url(fonts/barlow-condensed-latin-ext-500-italic.woff2) format('woff2');unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:'BC';font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'BC';font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:'BC';font-weight:800;font-display:swap;src:url(fonts/barlow-condensed-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'BC';font-weight:800;font-display:swap;src:url(fonts/barlow-condensed-latin-ext-800-normal.woff2) format('woff2');unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:'AN';font-display:swap;src:url(fonts/anton-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'AN';font-display:swap;src:url(fonts/anton-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:'IN';font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'IN';font-weight:400;font-display:swap;src:url(fonts/inter-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:'IN';font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'IN';font-weight:600;font-display:swap;src:url(fonts/inter-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-024F,U+1E00-1EFF}
+:root{color-scheme:dark;--bg:#0c0c0c;--card:#1c1c1e;--card2:#26262a;--ink:#f3f1ee;--mute:#a49ca3;--pink:#e5547f;--pink2:#ff6f98}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 IN,system-ui,sans-serif}
+body{padding:env(safe-area-inset-top,0px) max(16px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(16px,env(safe-area-inset-left,0px))}
+main{max-width:560px;margin:0 auto;padding-block:18px 36px;display:grid;gap:16px}
+[hidden]{display:none!important}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{display:flex;align-items:stretch;gap:10px;height:46px;color:var(--ink);text-decoration:none}
+.brand img{width:46px;height:46px;border-radius:11px;display:block}
+.brand span{display:flex;flex-direction:column;justify-content:space-between;padding:1px 0}
+.brand b{font:400 22px/22px AN,Impact,sans-serif;letter-spacing:.01em}
+.brand small{font:400 14px/14px IN,sans-serif;color:var(--mute)}
+.badge{font:700 13px/1 BC,sans-serif;padding:6px 10px;border-radius:12px;background:var(--card);color:var(--mute)}
+.center{text-align:center}
+.sub{font:italic 500 17px/1.2 BC,sans-serif;color:#cfc8cd;margin:0}
+.big{font:800 46px/.95 BC,Impact,sans-serif;letter-spacing:-.3px;margin:0}
+.big b{color:var(--pink);font-weight:800}
+.time{font:800 34px/1 BC,Impact,sans-serif;color:var(--pink);margin-top:2px}
+.huge{font:800 64px/1 BC,Impact,sans-serif;color:var(--pink)}
+.vpwrap{display:grid;justify-items:center;position:relative}
+.vp{position:relative;overflow:hidden;touch-action:none;box-shadow:0 16px 34px rgba(0,0,0,.6);cursor:crosshair;user-select:none;-webkit-user-select:none}
+.vp canvas{position:absolute;left:0;top:0;transform-origin:0 0;display:block}
+.vp.veil canvas{filter:blur(14px) brightness(.42)}
+.intro{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px}
+.intro .big{font-size:clamp(36px,10vw,50px);margin:6px 0 12px}
+.intro p.txt{font:400 15px/1.45 IN,sans-serif;color:#d8d2d6;max-width:28ch;margin:0 auto 20px}
+.zoom{display:flex;align-items:center;gap:12px;width:100%;max-width:420px;margin:12px auto 0}
+.zoom button{width:40px;height:40px;min-height:40px;border-radius:50%;padding:0;font:800 22px/1 BC,sans-serif;background:var(--card2);flex:none}
+.zoom input{flex:1;accent-color:var(--pink);height:28px}
+.pname{font:italic 500 15px BC,sans-serif;color:var(--mute);text-align:center;margin:8px 0 0}
+button,.btn{min-height:54px;border-radius:24px;border:0;background:var(--card2);color:var(--ink);padding:0 18px;font:800 21px BC,Impact,sans-serif;cursor:pointer;text-decoration:none;display:flex;align-items:center;justify-content:center;width:100%}
+button:focus-visible,.btn:focus-visible,input:focus-visible{outline:3px solid var(--pink2);outline-offset:2px}
+.pink{background:var(--pink);color:#fff}
+.btns{display:grid;gap:10px}
+.row2{display:flex;gap:10px}
+.row2 button{min-height:50px;font-size:19px}
+.toast{min-height:21px;font-size:14px;color:var(--pink2);text-align:center}
+.card{background:var(--card);border-radius:26px;padding:22px;display:grid;gap:10px}
+.lab{font:600 12px IN,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--pink)}
+.sheetbg{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:10}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:11;background:#1f1f22;border-radius:26px 26px 0 0;padding:14px max(18px,env(safe-area-inset-left,0px)) calc(24px + env(safe-area-inset-bottom,0px));max-width:560px;margin:0 auto}
+.grab{width:40px;height:5px;border-radius:3px;background:#48474c;margin:0 auto 14px}
+.sheet h3{font:700 24px BC,sans-serif;margin:0}
+.sheet ol{margin:10px 0 16px;padding-inline-start:20px;color:#d8d2d6;font:400 15px/1.55 IN,sans-serif}
+.ping{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;border:3px solid #fff;pointer-events:none;animation:pg .6s ease-out forwards}
+@keyframes pg{from{transform:scale(.4);opacity:1}to{transform:scale(1.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <a class="brand" id="brand" rel="noopener"><img src="appicon.png" alt=""><span><b>Frame Agent</b><small>Art History Game</small></span></a>
+    <span class="badge" id="badge">Hide &amp; seek</span>
+  </div>
+
+  <section id="game" hidden>
+    <div class="center" id="head">
+      <p class="sub" id="hSub"></p>
+      <h1 class="big" id="hTitle"></h1>
+      <div class="time" id="time">0.0s</div>
+    </div>
+    <div class="vpwrap" style="margin-top:14px">
+      <div class="vp veil" id="vp"><canvas id="cv" aria-label="Painting"></canvas>
+        <div class="intro" id="intro">
+          <div><p class="sub" id="inSub"></p><div class="big" id="inTitle"></div><p class="txt" id="inTxt"></p><button class="pink" id="startBtn" style="width:210px;margin:0 auto"></button></div>
+        </div>
+      </div>
+    </div>
+    <div class="zoom" id="zoomRow" hidden>
+      <button id="zOut" aria-label="Zoom out">−</button>
+      <input type="range" id="zr" min="1" max="4" step="0.01" value="1" aria-label="Zoom">
+      <button id="zIn" aria-label="Zoom in">+</button>
+    </div>
+    <p class="pname" id="pname"></p>
+  </section>
+
+  <section id="result" class="center" hidden>
+    <h2 class="big" id="rTitle" style="margin-top:6px"></h2>
+    <div class="huge" id="rTime"></div>
+    <p class="sub" id="rSub" style="font-size:15px"></p>
+    <p class="sub" id="rAgain" style="font-size:14px;color:var(--mute);margin-top:6px" hidden></p>
+  </section>
+
+  <div class="btns" id="playBtns" hidden>
+    <div class="row2"><button id="give" hidden></button><button id="howBtn"></button></div>
+  </div>
+  <div class="btns" id="resBtns" hidden>
+    <a class="btn pink" id="dl" rel="noopener"></a>
+    <button id="shareBtn"></button>
+    <div class="toast" id="toast"></div>
+  </div>
+
+  <section class="card" id="err" hidden>
+    <div class="lab" id="errLab"></div>
+    <h1 class="big" id="errH" style="font-size:42px"></h1>
+    <p style="margin:0;color:#cfc8cd" id="errTxt"></p>
+    <a class="btn pink" id="dl2" rel="noopener" style="margin-top:6px"></a>
+  </section>
+</main>
+
+<div class="sheetbg" id="howBg" hidden></div>
+<div class="sheet" id="how" hidden><div class="grab"></div><h3 id="howH"></h3>
+  <ol><li id="how1"></li><li id="how2"></li><li id="how3"></li></ol>
+  <button class="pink" id="howOk"></button></div>
+
+<script src="strings.js"></script>
+<script src="challenge-core.js"></script>
+<script>
+{
+const lang=(navigator.language||'en').slice(0,2).toLowerCase();
+const L=Object.assign({},FA_STR.en,FA_STR[lang]||{});
+document.documentElement.lang=FA_STR[lang]?lang:'en'; if(lang==='ar')document.documentElement.dir='rtl';
+const $=i=>document.getElementById(i), C=FAChallenge, cv=$('cv'), cx=cv.getContext('2d'), vp=$('vp');
+const agent=new Image(); agent.src='agent.png';
+let st=null,img=null,F=[0,0,0],t0=0,raf=0,started=false,done=false,gaveUp=false,code='',z=1,tx=0,ty=0,W=0,H=0;
+
+const IOS=/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const STORE=IOS?'https://apps.apple.com/app/id6814467983?ct=challenge':'https://play.google.com/store/apps/details?id=com.articgamestudio.frameagent&referrer=utm_source%3Dchallenge';
+for(const id of ['brand','dl','dl2'])$(id).href=STORE;
+const T={badge:'hs',errLab:'hs',dl:'dl',dl2:'dl2',shareBtn:'share',give:'give',startBtn:'start',inSub:'inSub',inTxt:'inTxt',howBtn:'how',howH:'how',how1:'how1',how2:'how2',how3:'how3',howOk:'gotIt'};
+for(const id in T)$(id).textContent=L[T[id]];
+$('hSub').textContent=L.here; $('hTitle').innerHTML=L.find;
+
+function fail(kind){$('err').hidden=false;$('errH').textContent=kind==='none'?L.noH:L.errH;$('errTxt').textContent=kind==='none'?L.noTxt:L.errTxt}
+function nameLine(){const p=C.PAINTINGS[st.p];return `${p.title} · ${p.artist}, ${p.year}`}
+function draw(reveal){
+  cx.drawImage(img,0,0); cx.save(); cx.translate(F[0],F[0]); C.drawAgent(cx,st,F[1],F[2],agent);
+  if(reveal){cx.lineWidth=Math.max(5,F[1]/200);cx.strokeStyle='#ff6f98';cx.beginPath();cx.arc(st.x*F[1],st.y*F[2],Math.max(st.s*F[1]*.85,F[1]*.04),0,7);cx.stroke()}
+  cx.restore();
+}
+
+/* ---------- viewport fit, zoom and pan ---------- */
+function fit(){
+  if(!img)return; const maxW=vp.parentNode.clientWidth, maxH=Math.max(260,innerHeight*(done?.5:.58));
+  let w=maxW,h=w*cv.height/cv.width; if(h>maxH){h=maxH;w=h*cv.width/cv.height}
+  W=Math.round(w);H=Math.round(h); vp.style.width=W+'px';vp.style.height=H+'px'; cv.style.width=W+'px';cv.style.height=H+'px'; apply();
+}
+function clamp(){tx=Math.min(0,Math.max(W-W*z,tx));ty=Math.min(0,Math.max(H-H*z,ty))}
+function apply(){clamp();cv.style.transform=`translate(${tx}px,${ty}px) scale(${z})`;$('zr').value=z}
+function zoomAt(nz,px,py){nz=Math.min(4,Math.max(1,nz));tx=px-(px-tx)*nz/z;ty=py-(py-ty)*nz/z;z=nz;apply()}
+$('zr').oninput=e=>zoomAt(+e.target.value,W/2,H/2);
+$('zIn').onclick=()=>zoomAt(z*1.4,W/2,H/2); $('zOut').onclick=()=>zoomAt(z/1.4,W/2,H/2);
+vp.addEventListener('wheel',e=>{if(!started||done)return;e.preventDefault();const r=vp.getBoundingClientRect();zoomAt(z*(e.deltaY<0?1.15:1/1.15),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+const P=new Map(); let pan=null,pinch=null,moved=false;
+vp.addEventListener('pointerdown',e=>{
+  if(!started||done)return; vp.setPointerCapture(e.pointerId); P.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(P.size===1){pan={x:e.clientX,y:e.clientY,tx,ty};moved=false}
+  if(P.size===2){const [a,b]=[...P.values()],r=vp.getBoundingClientRect();pinch={d:Math.hypot(a.x-b.x,a.y-b.y),z,mx:(a.x+b.x)/2-r.left,my:(a.y+b.y)/2-r.top};moved=true}
+});
+vp.addEventListener('pointermove',e=>{
+  if(!P.has(e.pointerId))return; P.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(pinch&&P.size>=2){const [a,b]=[...P.values()];zoomAt(pinch.z*Math.hypot(a.x-b.x,a.y-b.y)/pinch.d,pinch.mx,pinch.my);return}
+  if(pan){const dx=e.clientX-pan.x,dy=e.clientY-pan.y;if(Math.hypot(dx,dy)>7)moved=true;if(moved&&z>1){tx=pan.tx+dx;ty=pan.ty+dy;apply()}}
+});
+vp.addEventListener('pointerup',e=>{
+  if(!P.has(e.pointerId))return; P.delete(e.pointerId);
+  if(P.size<2)pinch=null;
+  if(P.size===0){ if(!moved&&pan)tap(e.clientX,e.clientY); pan=null }
+});
+vp.addEventListener('pointercancel',e=>{P.delete(e.pointerId);pinch=null;pan=null});
+
+/* ---------- finding ---------- */
+function tap(clientX,clientY){
+  const r=cv.getBoundingClientRect(), x=(clientX-r.left)*cv.width/r.width, y=(clientY-r.top)*cv.height/r.height;
+  const minPx=22*cv.width/r.width, pad=Math.max(.25,minPx/(st.s*F[1]));   // at least a ~44px finger target on screen
+  if(C.hit(st,F[1],F[2],agent,x-F[0],y-F[0],pad))return finish(false,((performance.now()-t0)/1000).toFixed(1));
+  const v=vp.getBoundingClientRect(),p=document.createElement('span');p.className='ping';p.style.left=(clientX-v.left)+'px';p.style.top=(clientY-v.top)+'px';vp.appendChild(p);setTimeout(()=>p.remove(),650);
+}
+function tick(){$('time').textContent=((performance.now()-t0)/1000).toFixed(1)+'s';if(!done)raf=requestAnimationFrame(tick)}
+const KEY=()=>'fa_r_'+code.slice(0,48);
+function store(o){try{localStorage.setItem(KEY(),JSON.stringify(o))}catch(e){}}
+function stored(){try{return JSON.parse(localStorage.getItem(KEY())||'null')}catch(e){return null}}
+function finish(gave,t,again){
+  done=true;gaveUp=gave;started=false;cancelAnimationFrame(raf); if(!again)store({gave,t});
+  z=1;tx=0;ty=0; vp.classList.remove('veil'); $('intro').hidden=true; draw(true);
+  $('head').hidden=true;$('zoomRow').hidden=true;$('pname').hidden=true;$('playBtns').hidden=true;
+  $('result').hidden=false;$('resBtns').hidden=false;
+  $('rTitle').textContent=gave?L.gaveH:L.found; $('rTime').textContent=gave?'':t+'s'; $('rTime').hidden=gave;
+  $('rSub').textContent=gave?L.gaveM+' · '+C.PAINTINGS[st.p].title:nameLine();
+  if(again){$('rAgain').hidden=false;$('rAgain').textContent=L.again}
+  vp.style.cursor='default'; fit();
+}
+$('give').onclick=()=>finish(true,'');
+const showHow=on=>{$('how').hidden=!on;$('howBg').hidden=!on};
+$('howBtn').onclick=()=>showHow(true);$('howOk').onclick=()=>showHow(false);$('howBg').onclick=()=>showHow(false);
+
+/* ---------- share card (image only) ---------- */
+function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
+async function makeCard(){
+  await document.fonts.ready;
+  const Wc=1080,Hc=1920,k=document.createElement('canvas');k.width=Wc;k.height=Hc;const c=k.getContext('2d');
+  c.fillStyle='#0c0c0c';c.fillRect(0,0,Wc,Hc);
+  const g=c.createRadialGradient(Wc/2,0,50,Wc/2,0,1200);g.addColorStop(0,'rgba(229,84,127,.18)');g.addColorStop(1,'rgba(229,84,127,0)');c.fillStyle=g;c.fillRect(0,0,Wc,Hc);
+  const ic=new Image();ic.src='appicon.png';await ic.decode().catch(()=>{});
+  const bx=(Wc-(100+20+330))/2; c.save();rr(c,bx,120,100,100,24);c.clip();c.drawImage(ic,bx,120,100,100);c.restore();
+  c.fillStyle='#f3f1ee';c.font='400 54px AN,Impact,sans-serif';c.textBaseline='top';c.fillText('Frame Agent',bx+122,116);
+  c.fillStyle='#a49ca3';c.font='400 32px IN,sans-serif';c.textBaseline='bottom';c.fillText('Art History Game',bx+124,220);
+  let mw=940,mh=mw*cv.height/cv.width; if(mh>1080){mh=1080;mw=mh*cv.width/cv.height}
+  c.shadowColor='rgba(0,0,0,.6)';c.shadowBlur=50;c.shadowOffsetY=22;c.drawImage(cv,(Wc-mw)/2,300+(1080-mh)/2,mw,mh);c.shadowColor='transparent';
+  c.textAlign='center';c.textBaseline='alphabetic';
+  if(gaveUp){c.fillStyle='#f3f1ee';c.font='800 120px BC,Impact,sans-serif';c.fillText(L.gaveH,Wc/2,1600)}
+  else{c.fillStyle='#f3f1ee';c.font='800 112px BC,Impact,sans-serif';c.fillText(L.found,Wc/2,1530);c.fillStyle='#e5547f';c.font='800 200px BC,Impact,sans-serif';c.fillText($('rTime').textContent,Wc/2,1740)}
+  c.fillStyle='#a49ca3';c.font='400 38px IN,sans-serif';c.fillText(nameLine(),Wc/2,1830);
+  return new Promise(r=>k.toBlob(r,'image/png'));
+}
+$('shareBtn').onclick=async()=>{
+  let blob;try{blob=await makeCard()}catch(e){} if(!blob)return;
+  const file=new File([blob],'frame-agent-result.png',{type:'image/png'});
+  if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file]});return}catch(e){if(e&&e.name==='AbortError')return}}
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='frame-agent-result.png';document.body.appendChild(a);a.click();a.remove();$('toast').textContent=L.saved;
+};
+
+/* ---------- start ---------- */
+async function start(){
+  code=location.hash.slice(1);
+  if(!code.startsWith('c-'))return fail('none');
+  try{st=await C.decode(code)}catch(e){return fail(e)}
+  img=new Image();img.src='paintings/'+st.p+'.jpg';
+  await Promise.all([img.decode(),agent.decode()]).catch(()=>{});
+  if(!img.naturalWidth)return fail('unreadable');
+  cv.width=img.naturalWidth;cv.height=img.naturalHeight; F=C.PAINTINGS[st.p].frame||[0,cv.width,cv.height];
+  $('game').hidden=false;$('pname').textContent=nameLine();$('inTitle').textContent=C.PAINTINGS[st.p].title;
+  draw(false); fit(); addEventListener('resize',fit);
+  const prev=stored(); if(prev)return finish(prev.gave,prev.t,true);
+  $('head').style.visibility='hidden';
+  $('startBtn').onclick=()=>{
+    $('intro').hidden=true;vp.classList.remove('veil');$('head').style.visibility='visible';$('zoomRow').hidden=false;$('playBtns').hidden=false;
+    started=true;t0=performance.now();tick(); setTimeout(()=>{if(!done)$('give').hidden=false},45000);
+  };
+}
+addEventListener('hashchange',()=>location.reload());
+start();
+}
+</script>
+</body>
+</html>
