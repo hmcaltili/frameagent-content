@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <base href="/c/">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Can you find my agent? · Frame Agent</title>
-<meta name="description" content="A friend hid a secret agent in a famous painting. Find it as fast as you can.">
-<meta property="og:title" content="Can you find my agent?">
-<meta property="og:description" content="A friend hid a secret agent in Hunters in the Snow. Tap to play, no download needed.">
-<meta property="og:image" content="https://content.articgamestudio.com/c/og/p20.jpg">
+<title>Frame Agent</title>
+<meta name="description" content="🕵️ Hunters in the Snow · Pieter Bruegel the Elder">
+<meta property="og:title" content="Frame Agent">
+<meta property="og:description" content="🕵️ Hunters in the Snow · Pieter Bruegel the Elder">
+<meta property="og:image" content="https://content.articgamestudio.com/c/og/p20.jpg?v=2">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -134,6 +134,7 @@ button:focus-visible,.btn:focus-visible,input:focus-visible{outline:3px solid va
   <button class="pink" id="howOk"></button></div>
 
 <script src="strings.js"></script>
+<script src="titles.js"></script>
 <script src="challenge-core.js"></script>
 <script>
 {
@@ -152,7 +153,8 @@ for(const id in T)$(id).textContent=L[T[id]];
 $('hSub').textContent=L.here; $('hTitle').innerHTML=L.find;
 
 function fail(kind){$('err').hidden=false;$('errH').textContent=kind==='none'?L.noH:L.errH;$('errTxt').textContent=kind==='none'?L.noTxt:L.errTxt}
-function nameLine(){const p=C.PAINTINGS[st.p];return `${p.title} · ${p.artist}, ${p.year}`}
+const PT=id=>((window.FA_TITLES||{})[lang]||{})[id]||C.PAINTINGS[id].title;
+function nameLine(){const p=C.PAINTINGS[st.p];return `${PT(st.p)} · ${p.artist}, ${p.year}`}
 function draw(reveal){
   cx.drawImage(img,0,0); cx.save(); cx.translate(F[0],F[0]); C.drawAgent(cx,st,F[1],F[2],agent);
   if(reveal){cx.lineWidth=Math.max(5,F[1]/200);cx.strokeStyle='#ff6f98';cx.beginPath();cx.arc(st.x*F[1],st.y*F[2],Math.max(st.s*F[1]*.85,F[1]*.04),0,7);cx.stroke()}
@@ -206,7 +208,7 @@ function finish(gave,t,again){
   $('head').hidden=true;$('zoomRow').hidden=true;$('pname').hidden=true;$('playBtns').hidden=true;
   $('result').hidden=false;$('resBtns').hidden=false;
   $('rTitle').textContent=gave?L.gaveH:L.found; $('rTime').textContent=gave?'':t+'s'; $('rTime').hidden=gave;
-  $('rSub').textContent=gave?L.gaveM+' · '+C.PAINTINGS[st.p].title:nameLine();
+  $('rSub').textContent=gave?L.gaveM+' · '+PT(st.p):nameLine();
   if(again){$('rAgain').hidden=false;$('rAgain').textContent=L.again}
   vp.style.cursor='default'; fit();
 }
@@ -249,7 +251,7 @@ async function start(){
   await Promise.all([img.decode(),agent.decode()]).catch(()=>{});
   if(!img.naturalWidth)return fail('unreadable');
   cv.width=img.naturalWidth;cv.height=img.naturalHeight; F=C.PAINTINGS[st.p].frame||[0,cv.width,cv.height];
-  $('game').hidden=false;$('pname').textContent=nameLine();$('inTitle').textContent=C.PAINTINGS[st.p].title;
+  $('game').hidden=false;$('pname').textContent=nameLine();$('inTitle').textContent=PT(st.p);
   draw(false); fit(); addEventListener('resize',fit);
   const prev=stored(); if(prev)return finish(prev.gave,prev.t,true);
   $('head').style.visibility='hidden';
