@@ -73,6 +73,36 @@ button:focus-visible,.btn:focus-visible,input:focus-visible{outline:3px solid va
 .ping{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;border:3px solid #fff;pointer-events:none;animation:pg .6s ease-out forwards}
 @keyframes pg{from{transform:scale(.4);opacity:1}to{transform:scale(1.6);opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* ---------- computers with a mouse or trackpad ---------- */
+.stores,.dkh{display:none}
+@media (hover:hover) and (pointer:fine){
+  .stores{display:grid;gap:10px} #dl{display:none}
+  button:hover,.btn:hover{filter:brightness(1.12)}
+}
+@media (hover:hover) and (pointer:fine) and (min-width:900px) and (min-height:480px){
+  body{padding:0 20px;overflow:hidden}
+  main{max-width:none;height:100vh;padding-block:12px 14px;grid-template-columns:minmax(0,1fr);grid-template-rows:46px minmax(0,1fr);gap:12px}
+  main.done{grid-template-rows:46px minmax(0,1fr) auto auto}
+  .top{grid-row:1;grid-column:1}
+  #game{display:contents}
+  #head{grid-row:1;grid-column:1;justify-self:center;align-self:center;display:flex;align-items:baseline;gap:16px;pointer-events:none}
+  #hSub{display:none}
+  #head .big{font-size:36px} #head .time{font-size:36px;margin:0;min-width:3.2ch;text-align:start;font-variant-numeric:tabular-nums}
+  .vpwrap{grid-row:2;grid-column:1;margin:0!important;align-items:center;align-content:center}
+  .zoom,.pname,#howBtn,#shareBtn,#toast{display:none!important}
+  #playBtns{grid-row:1;grid-column:1;justify-self:end;z-index:2} main:not(.done):has(#give:not([hidden])) #badge{visibility:hidden} #playBtns button{min-height:42px;font-size:18px;border-radius:21px;width:auto}
+  .intro{position:fixed;inset:70px 20px 14px;z-index:3} .intro .sub{font-size:22px} .intro .big{font-size:clamp(44px,min(6vw,10vh),84px);margin:8px 0 14px} .intro p.txt{font-size:18px;max-width:36ch}
+  #startBtn{width:260px!important;min-height:62px;font-size:26px}
+  .dkh{display:block;margin:24px auto 0;font:400 17px/1.6 IN,sans-serif;color:#e4dee2;max-width:60ch} .dkh span{display:block}
+  #result{grid-row:3;display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;column-gap:18px}
+  #result[hidden]{display:none!important}
+  #rTitle{margin:0!important;font-size:46px} #rTime{font-size:58px} #rSub{flex:0 0 100%;font-size:18px!important;margin-top:4px} #rAgain{flex:0 0 100%;margin-top:2px!important}
+  #resBtns{grid-row:4;width:min(520px,100%);justify-self:center}
+  .stores{grid-template-columns:1fr 1fr}
+  @media (max-width:1180px){#head .big,#head .time{font-size:28px}}
+  #err{grid-row:2;align-self:center;justify-self:center;width:min(560px,100%)}
+  .sheet{bottom:auto;top:50%;transform:translateY(-50%);border-radius:26px;padding:26px} .grab{display:none}
+}
 </style>
 </head>
 <body>
@@ -91,7 +121,7 @@ button:focus-visible,.btn:focus-visible,input:focus-visible{outline:3px solid va
     <div class="vpwrap" style="margin-top:14px">
       <div class="vp veil" id="vp"><canvas id="cv" aria-label="Painting"></canvas>
         <div class="intro" id="intro">
-          <div><p class="sub" id="inSub"></p><div class="big" id="inTitle"></div><p class="txt" id="inTxt"></p><button class="pink" id="startBtn" style="width:210px;margin:0 auto"></button></div>
+          <div><p class="sub" id="inSub"></p><div class="big" id="inTitle"></div><p class="txt" id="inTxt"></p><button class="pink" id="startBtn" style="width:210px;margin:0 auto"></button><p class="dkh"><span id="dkC"></span><span id="dkZ"></span></p></div>
         </div>
       </div>
     </div>
@@ -115,6 +145,7 @@ button:focus-visible,.btn:focus-visible,input:focus-visible{outline:3px solid va
   </div>
   <div class="btns" id="resBtns" hidden>
     <a class="btn pink" id="dl" rel="noopener"></a>
+    <div class="stores"><a class="btn pink" id="dlA" rel="noopener">App Store</a><a class="btn pink" id="dlG" rel="noopener">Google Play</a></div>
     <button id="shareBtn"></button>
     <div class="toast" id="toast"></div>
   </div>
@@ -134,6 +165,7 @@ button:focus-visible,.btn:focus-visible,input:focus-visible{outline:3px solid va
 
 <script src="strings.js"></script>
 <script src="titles.js"></script>
+<script src="desk.js"></script>
 <script src="sym.js"></script>
 <script src="challenge-core.js"></script>
 <script>
@@ -148,6 +180,9 @@ let st=null,img=null,F=[0,0,0],t0=0,raf=0,started=false,done=false,gaveUp=false,
 const IOS=/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const STORE=IOS?'https://apps.apple.com/app/id6814467983?ct=challenge':'https://play.google.com/store/apps/details?id=com.articgamestudio.frameagent&referrer=utm_source%3Dchallenge';
 for(const id of ['brand','dl','dl2'])$(id).href=STORE;
+// a computer can't tell which phone the player has, so it offers both stores
+$('dlA').href='https://apps.apple.com/app/id6814467983?ct=challenge';$('dlG').href='https://play.google.com/store/apps/details?id=com.articgamestudio.frameagent&referrer=utm_source%3Dchallenge';
+const WIDE=matchMedia('(hover:hover) and (pointer:fine) and (min-width:900px) and (min-height:480px)'), DK=FA_DESK[lang]||FA_DESK.en; $('dkC').textContent=DK[0];$('dkZ').textContent=DK[2];
 const T={badge:'hs',errLab:'hs',dl:'dl',dl2:'dl2',shareBtn:'share',give:'give',startBtn:'start',inSub:'inSub',inTxt:'inTxt',howBtn:'how',howH:'how',how1:'how1',how2:'how2',how3:'how3',howOk:'gotIt'};
 for(const id in T)$(id).textContent=L[T[id]];
 $('hSub').textContent=L.here; $('hTitle').innerHTML=L.find;
@@ -164,7 +199,7 @@ function draw(reveal){
 
 /* ---------- viewport fit, zoom and pan ---------- */
 function fit(){
-  if(!img)return; const maxW=vp.parentNode.clientWidth, maxH=Math.max(260,innerHeight*(done?.5:.58));
+  if(!img)return; const maxW=vp.parentNode.clientWidth, maxH=WIDE.matches?Math.max(200,innerHeight-(done?14+$('result').offsetHeight+$('resBtns').offsetHeight+94:86)):Math.max(260,innerHeight*(done?.5:.58));
   let w=maxW,h=w*cv.height/cv.width; if(h>maxH){h=maxH;w=h*cv.width/cv.height}
   W=Math.round(w);H=Math.round(h); vp.style.width=W+'px';vp.style.height=H+'px'; cv.style.width=W+'px';cv.style.height=H+'px'; apply();
 }
@@ -173,10 +208,10 @@ function apply(){clamp();cv.style.transform=`translate(${tx}px,${ty}px) scale(${
 function zoomAt(nz,px,py){nz=Math.min(4,Math.max(1,nz));tx=px-(px-tx)*nz/z;ty=py-(py-ty)*nz/z;z=nz;apply()}
 $('zr').oninput=e=>zoomAt(+e.target.value,W/2,H/2);
 $('zIn').onclick=()=>zoomAt(z*1.4,W/2,H/2); $('zOut').onclick=()=>zoomAt(z/1.4,W/2,H/2);
-vp.addEventListener('wheel',e=>{if(!started||done)return;e.preventDefault();const r=vp.getBoundingClientRect();zoomAt(z*(e.deltaY<0?1.15:1/1.15),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+vp.addEventListener('wheel',e=>{if(!started||done)return;e.preventDefault();const r=vp.getBoundingClientRect();const d=Math.max(-120,Math.min(120,e.deltaY*(e.deltaMode?33:1)));zoomAt(z*Math.exp(-d*(e.ctrlKey?.012:.0022)),e.clientX-r.left,e.clientY-r.top)},{passive:false});
 const P=new Map(); let pan=null,pinch=null,moved=false;
 vp.addEventListener('pointerdown',e=>{
-  if(!started||done)return; vp.setPointerCapture(e.pointerId); P.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(!started||done||(e.pointerType==='mouse'&&e.button!==0))return; vp.setPointerCapture(e.pointerId); P.set(e.pointerId,{x:e.clientX,y:e.clientY});
   if(P.size===1){pan={x:e.clientX,y:e.clientY,tx,ty};moved=false}
   if(P.size===2){const [a,b]=[...P.values()],r=vp.getBoundingClientRect();pinch={d:Math.hypot(a.x-b.x,a.y-b.y),z,mx:(a.x+b.x)/2-r.left,my:(a.y+b.y)/2-r.top};moved=true}
 });
@@ -204,7 +239,7 @@ const KEY=()=>'fa_r_'+code.slice(0,48);
 function store(o){try{localStorage.setItem(KEY(),JSON.stringify(o))}catch(e){}}
 function stored(){try{return JSON.parse(localStorage.getItem(KEY())||'null')}catch(e){return null}}
 function finish(gave,t,again){
-  done=true;gaveUp=gave;started=false;cancelAnimationFrame(raf); if(!again)store({gave,t});
+  done=true;document.querySelector('main').classList.add('done');gaveUp=gave;started=false;cancelAnimationFrame(raf); if(!again)store({gave,t});
   z=1;tx=0;ty=0; vp.classList.remove('veil'); $('intro').hidden=true; draw(true);
   $('head').hidden=true;$('zoomRow').hidden=true;$('pname').hidden=true;$('playBtns').hidden=true;
   $('result').hidden=false;$('resBtns').hidden=false;
@@ -248,7 +283,7 @@ async function start(){
   code=location.hash.slice(1);
   if(!code.startsWith('c-'))return fail('none');
   try{st=await C.decode(code)}catch(e){return fail(e)}
-  if(st.k){agent.src='sym-'+st.k+'.png';const m={here:'hSub',inSub:'inSub',how1:'how1',how2:'how2',how3:'how3',find:'hTitle'};for(const k in m)$(m[k]).textContent=SX(k)||$(m[k]).textContent}
+  if(st.k){$('dkC').textContent=DK[1];agent.src='sym-'+st.k+'.png';const m={here:'hSub',inSub:'inSub',how1:'how1',how2:'how2',how3:'how3',find:'hTitle'};for(const k in m)$(m[k]).textContent=SX(k)||$(m[k]).textContent}
   img=new Image();img.src='paintings/'+st.p+'.jpg';
   await Promise.all([img.decode(),agent.decode()]).catch(()=>{});
   if(!img.naturalWidth)return fail('unreadable');
