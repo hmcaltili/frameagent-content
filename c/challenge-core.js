@@ -10,6 +10,8 @@
  *   s   agent width as a share of painting width
  *   r   rotation in degrees
  *   col agent colour, picked from the painting
+ *   k   symbol, only when it is not the agent: h heart, s star, c cat, b butterfly, k key
+ *       (outside the signature on purpose: older app versions still open the link and show the agent)
  *   g   signature (first 5 bytes of SHA-256 over KEY + fields), hex
  */
 (function (root) {
@@ -156,7 +158,9 @@
   }
   function clean(st) {
     var r4 = function (n) { return Math.round(n * 10000) / 10000; };
-    return { v: 2, p: st.p, x: r4(st.x), y: r4(st.y), s: r4(st.s), r: Math.round(st.r || 0), col: String(st.col).toLowerCase() };
+    var o = { v: 2, p: st.p, x: r4(st.x), y: r4(st.y), s: r4(st.s), r: Math.round(st.r || 0), col: String(st.col).toLowerCase() };
+    if (st.k && st.k !== 'a') o.k = st.k;
+    return o;
   }
   function valid(o) {
     return o && o.v === 2 && PAINTINGS.hasOwnProperty(o.p) &&
@@ -164,7 +168,7 @@
       typeof o.y === 'number' && o.y >= 0 && o.y <= 1 &&
       typeof o.s === 'number' && o.s >= 0.02 && o.s <= 0.2 &&
       typeof o.r === 'number' && Math.abs(o.r) <= 45 &&
-      /^#[0-9a-f]{6}$/.test(o.col);
+      /^#[0-9a-f]{6}$/.test(o.col) && (o.k === undefined || /^[hscbk]$/.test(o.k));
   }
 
   // state -> code (string starting with "c-")
@@ -224,6 +228,9 @@
   }
 
   var api = { PAINTINGS: PAINTINGS, SIZE: [0.04, 0.12], _sha256: sha256, encode: encode, decode: decode, drawAgent: drawAgent, hit: hit, valid: valid, clean: clean,
-    link: function (code, p) { return 'https://content.articgamestudio.com/c/' + (p ? p + '/' : '') + '#' + code; } };
+    // lang + symbol pick the link preview card (c/p6-tr-h/): title in the sender's language, symbol on the image
+    link: function (code, p, lang, k) {
+      var L = /^(en|tr|es|fr|de|it|pt|nl|pl|ru|ja|ko|ar)$/.test(lang || '') ? lang : 'en';
+      return 'https://content.articgamestudio.com/c/' + (p ? p + '-' + L + '-' + (k || 'a') + '/' : '') + '#' + code; } };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.FAChallenge = api;
 })(typeof self !== 'undefined' ? self : this);
