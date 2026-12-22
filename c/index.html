@@ -170,7 +170,7 @@ button:focus-visible,.btn:focus-visible,input:focus-visible{outline:3px solid va
 <script src="challenge-core.js"></script>
 <script>
 {
-const lang=(navigator.language||'en').slice(0,2).toLowerCase();
+let lang=(navigator.language||'en').slice(0,2).toLowerCase(); if(!FASym.TX[lang])lang='en';   // only the 13 game languages, everything else is fully English
 const L=Object.assign({},FA_STR.en,FA_STR[lang]||{});
 document.documentElement.lang=FA_STR[lang]?lang:'en'; if(lang==='ar')document.documentElement.dir='rtl';
 const $=i=>document.getElementById(i), C=FAChallenge, cv=$('cv'), cx=cv.getContext('2d'), vp=$('vp');
@@ -283,7 +283,7 @@ async function start(){
   code=location.hash.slice(1);
   if(!code.startsWith('c-'))return fail('none');
   try{st=await C.decode(code)}catch(e){return fail(e)}
-  if(st.k){$('dkC').textContent=DK[1];agent.src='sym-'+st.k+'.png';const m={here:'hSub',inSub:'inSub',how1:'how1',how2:'how2',how3:'how3',find:'hTitle'};for(const k in m)$(m[k]).textContent=SX(k)||$(m[k]).textContent}
+  if(st.k){$('dkC').textContent=DK[1];$('inTxt').textContent=L.inTxt.replace(/^[^.。]*[.。]\s*/,'');agent.src='sym-'+st.k+'.png';const m={here:'hSub',inSub:'inSub',how1:'how1',how2:'how2',how3:'how3',find:'hTitle'};for(const k in m)$(m[k]).textContent=SX(k)||$(m[k]).textContent}
   img=new Image();img.src='paintings/'+st.p+'.jpg';
   await Promise.all([img.decode(),agent.decode()]).catch(()=>{});
   if(!img.naturalWidth)return fail('unreadable');
