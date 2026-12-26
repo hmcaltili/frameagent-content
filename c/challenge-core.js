@@ -21,7 +21,7 @@
   // anyone who reads this file can find it.
   var KEY = 'frameagent-hs-2026';
 
-  // The 75 game paintings. frame: [border, paintingWidth, paintingHeight] in pixels of the
+  // The 100 game paintings. frame: [border, paintingWidth, paintingHeight] in pixels of the
   // framed image (game: assets/hd/<id>.webp, web: c/paintings/<id>.jpg, same size).
   // Agent coordinates are always relative to the painting itself, never the frame.
   // lv: the game level that has this painting (it must be cleared before hiding in it).
@@ -100,7 +100,32 @@
     p72: { title: "The Wedding Dance", artist: "Pieter Bruegel the Elder", year: "1566", lv: 72, frame: [130, 1739, 1314] },
     p73: { title: "Haystacks (End of Summer)", artist: "Claude Monet", year: "1891", lv: 73, frame: [130, 1739, 977] },
     p74: { title: "The Umbrellas", artist: "Pierre-Auguste Renoir", year: "c. 1885", lv: 74, frame: [130, 1066, 1739] },
-    p75: { title: "Children's Games", artist: "Pieter Bruegel the Elder", year: "1560", lv: 75, frame: [130, 1739, 1232] }
+    p75: { title: "Children's Games", artist: "Pieter Bruegel the Elder", year: "1560", lv: 75, frame: [130, 1739, 1232] },
+    p76: { title: "The Tortoise Trainer", artist: "Osman Hamdi Bey", year: "1906", lv: 76, frame: [130,  930,  1739] },
+    p77: { title: "Two Musician Girls", artist: "Osman Hamdi Bey", year: "1880", lv: 77, frame: [130,  1193,  1739] },
+    p78: { title: "Morning in a Pine Forest", artist: "Ivan Shishkin & Konstantin Savitsky", year: "1889", lv: 78, frame: [130,  1739,  1179] },
+    p79: { title: "Portrait of an Unknown Woman", artist: "Ivan Kramskoi", year: "1883", lv: 79, frame: [130,  1739,  1310] },
+    p80: { title: "The Poor Poet", artist: "Carl Spitzweg", year: "1839", lv: 80, frame: [130,  1739,  1360] },
+    p81: { title: "Young Hare", artist: "Albrecht Dürer", year: "1502", lv: 81, frame: [130,  1566,  1739] },
+    p82: { title: "Surprised!", artist: "Henri Rousseau", year: "1891", lv: 82, frame: [130,  1739,  1390] },
+    p83: { title: "The Horse Fair", artist: "Rosa Bonheur", year: "1852–1855", lv: 83, frame: [130,  1739,  824] },
+    p84: { title: "Strolling along the Seashore", artist: "Joaquín Sorolla", year: "1909", lv: 84, frame: [130,  1717,  1739] },
+    p85: { title: "The Parasol", artist: "Francisco Goya", year: "1777", lv: 85, frame: [130,  1739,  1205] },
+    p86: { title: "Summer", artist: "Giuseppe Arcimboldo", year: "1563", lv: 86, frame: [130,  1314,  1739] },
+    p87: { title: "The Fourth Estate", artist: "Giuseppe Pellizza da Volpedo", year: "1901", lv: 87, frame: [130,  1739,  946] },
+    p88: { title: "Saudade", artist: "Almeida Júnior", year: "1899", lv: 88, frame: [130,  872,  1739] },
+    p89: { title: "The Laughing Cavalier", artist: "Frans Hals", year: "1624", lv: 89, frame: [130,  1424,  1739] },
+    p90: { title: "Composition II in Red, Blue and Yellow", artist: "Piet Mondrian", year: "1930", lv: 90, frame: [130,  1716,  1739] },
+    p91: { title: "Stańczyk", artist: "Jan Matejko", year: "1862", lv: 91, frame: [130,  1739,  1294] },
+    p92: { title: "Storks", artist: "Józef Chełmoński", year: "1900", lv: 92, frame: [130,  1739,  1324] },
+    p93: { title: "Sudden Shower over Shin-Ōhashi Bridge", artist: "Utagawa Hiroshige", year: "1857", lv: 93, frame: [130,  1147,  1739] },
+    p94: { title: "Red Fuji", artist: "Katsushika Hokusai", year: "c. 1831", lv: 94, frame: [130,  1739,  1174] },
+    p95: { title: "Ssireum", artist: "Kim Hong-do", year: "late 18th c.", lv: 95, frame: [130,  1445,  1739] },
+    p96: { title: "Seodang", artist: "Kim Hong-do", year: "late 18th c.", lv: 96, frame: [130,  1482,  1739] },
+    p97: { title: "The Procession", artist: "Yahya al-Wasiti", year: "1237", lv: 97, frame: [130,  1739,  1726] },
+    p98: { title: "The Camel Rider", artist: "Yahya al-Wasiti", year: "1237", lv: 98, frame: [130,  1739,  1699] },
+    p99: { title: "The Hay Wain", artist: "John Constable", year: "1821", lv: 99, frame: [130,  1739,  1199] },
+    p100: { title: "Breezing Up", artist: "Winslow Homer", year: "1873–1876", lv: 100, frame: [130,  1739,  1094] }
   };
 
   var A = 'abcdefghijklmnopqrstuvwxyz234567';
